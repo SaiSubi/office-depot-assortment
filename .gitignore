@@ -1,0 +1,7 @@
+data 2/
+data/
+*.parquet
+*.pdf
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
