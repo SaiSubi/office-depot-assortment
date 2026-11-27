@@ -1,0 +1,4 @@
+closures with a clean pre-period: 17 of 33
+liquidation starts: median 9.0 (IQR 8.0-10.0) weeks before the store's sales collapse
+peak volume: median 2.9 (IQR 2.4-3.7) x normal units (3-week average)
+extra units sold during liquidation: median 9.0 (IQR 6.7-11.2) weeks of normal sales

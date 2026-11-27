@@ -1,0 +1,58 @@
+store_id,group,data_stop,n_snaps,last_live,first_gone,titles
+895,stopped_reporting,2025-06-23,2,20241109,20251216,20251216:gone 20241109:live
+103,stopped_reporting,2025-04-21,4,20250807,,20250807:live
+861,stopped_reporting,2025-04-21,3,20241012,20251116,20251116:gone 20241012:live
+67,stopped_reporting,2024-12-16,2,20241013,20251012,20251012:gone 20241013:live
+511,stopped_reporting,2025-06-16,2,,20251209,20251209:gone 20241007:other
+6268,stopped_reporting,2025-11-17,0,,,
+12,stopped_reporting,2024-10-21,0,,,
+628,stopped_reporting,2024-11-18,0,,,
+6760,stopped_reporting,2025-03-24,0,,,
+2518,stopped_reporting,2026-04-27,0,,,
+406,stopped_reporting,2026-09-14,0,,,
+211,stopped_reporting,2025-12-22,0,,,
+6249,stopped_reporting,2026-09-07,0,,,
+6567,stopped_reporting,2025-07-28,0,,,
+6745,stopped_reporting,2025-02-24,1,,,20240224:other
+948,stopped_reporting,2025-07-28,3,20250715,20260309,20260309:gone 20250715:live
+2148,stopped_reporting,2026-06-22,3,20251016,,20251016:live
+663,stopped_reporting,2025-06-30,4,20241102,20251118,20251118:gone 20241102:live
+2706,stopped_reporting,2026-02-23,2,20250715,,20250715:live
+945,stopped_reporting,2026-02-23,4,,20260811,20260811:gone 20260122:other 20250910:other 20241011:other
+17,stopped_reporting,2025-11-17,0,,,
+6208,stopped_reporting,2024-11-18,0,,,
+129,stopped_reporting,2025-05-26,0,,,
+2210,stopped_reporting,2025-12-01,0,,,
+61,stopped_reporting,2026-06-22,0,,,
+2256,stopped_reporting,2025-12-01,4,20260612,,20260612:live
+6750,stopped_reporting,2025-03-24,2,20241205,,20241205:live
+6478,stopped_reporting,2025-03-24,0,,,
+2162,stopped_reporting,2025-10-27,3,20241014,20251106,20251106:gone 20241014:live
+554,stopped_reporting,2026-09-14,2,20251015,,20251015:live
+6659,stopped_reporting,2026-02-23,3,20260211,,20260211:live
+2280,stopped_reporting,2025-07-28,2,20241013,20250910,20250910:gone 20241013:live
+2332,stopped_reporting,2026-04-27,4,20251206,,20251206:live
+2220,stopped_reporting,2025-06-23,3,,,20251210:other 20241013:other 20240501:other
+6178,stopped_reporting,2026-01-26,0,,,
+6186,comp_control,,0,,,
+102,comp_control,,0,,,
+3293,comp_control,,0,,,
+108,comp_control,,5,20251205,,20251205:live
+2796,comp_control,,5,20251013,,20251013:live
+6684,comp_control,,0,,,
+2386,comp_control,,4,20251216,,20251216:live
+2362,comp_control,,2,20250907,,20250907:live
+597,comp_control,,2,20260317,,20260317:live
+155,comp_control,,3,20250909,,20250909:live
+416,comp_control,,3,20251212,,20251212:live
+477,comp_control,,6,20251107,,20251107:live
+3266,comp_control,,2,20260710,,20260710:live
+88,comp_control,,4,,,20260810:other 20250917:other 20241107:other 20241006:other
+6167,comp_control,,0,,,
+917,tracking_gap_returned,,0,,,
+922,tracking_gap_returned,,3,20251207,,20251207:live
+943,tracking_gap_returned,,3,20241106,,20250809:other 20241106:live
+952,tracking_gap_returned,,5,20260714,,20260714:live
+2175,tracking_gap_returned,,4,20251009,,20260807:other 20260225:other 20251009:live
+6235,tracking_gap_returned,,0,,,
+6336,tracking_gap_returned,,0,,,
