@@ -1,4 +1,4 @@
-/Users/saisubramanian/UCLA/Fall2026/Retail Analytics/final_project/verification/closures/c11_recapture_v2.py:262: RuntimeWarning: invalid value encountered in scalar divide
+verification/closures/c11_recapture_v2.py:262: RuntimeWarning: invalid value encountered in scalar divide
   loo = [t[t.event != e].num.sum() / t[t.event != e].den.sum() for e in t.event]
  event               city state close_week                why  n_catch  catch_mi  n_pre  n_A  n_B  contam_wks  n_hang  n_steady
     12            HOUSTON    TX 2024-10-21    pre weeks 0 < 8        5      10.5    NaN  NaN  NaN         NaN     NaN       NaN
