@@ -1,0 +1,569 @@
+cell,B,yoy_rel,base,tx,fl,grp,rev,perm
+Art Supplies > Art & Craft Paper > Construction Paper | TX1 FL1,CA,-0.0845904562945372,2.5134680134680134,True,True,both_eligible,456715.22,False
+Art Supplies > Art & Craft Paper > Construction Paper | TX1 FL1,TX,-0.067915111951996,2.5134680134680134,True,True,both_eligible,456715.22,False
+Art Supplies > Art & Craft Paper > Craft & Tissue Paper | TX0 FL0,CA,-0.33909034968502244,1.7373205741626792,False,False,other,661948.96,False
+Art Supplies > Art & Craft Paper > Craft & Tissue Paper | TX0 FL0,TX,-0.07047001766365912,1.7373205741626792,False,False,other,661948.96,False
+Art Supplies > Coloring & Drawing > Art Markers | TX1 FL1,CA,0.003956060990497605,10.75364758698092,True,True,both_eligible,3075429.26,False
+Art Supplies > Coloring & Drawing > Art Markers | TX1 FL1,TX,0.026054165637864335,10.75364758698092,True,True,both_eligible,3075429.26,False
+Art Supplies > Coloring & Drawing > Colored Pencils | TX1 FL0,CA,,,True,False,tx_only,74.99,False
+Art Supplies > Coloring & Drawing > Colored Pencils | TX1 FL0,TX,,,True,False,tx_only,74.99,False
+Art Supplies > Coloring & Drawing > Colored Pencils | TX1 FL1,CA,-0.05562157429451159,5.455502392344497,True,True,both_eligible,1282899.54,False
+Art Supplies > Coloring & Drawing > Colored Pencils | TX1 FL1,TX,0.007917724543252014,5.455502392344497,True,True,both_eligible,1282899.54,False
+Art Supplies > Coloring & Drawing > Coloring & Activity Books | TX0 FL0,CA,0.08178875432065036,4.7418630751964095,False,False,other,749483.14,False
+Art Supplies > Coloring & Drawing > Coloring & Activity Books | TX0 FL0,TX,-0.04682498714434219,4.7418630751964095,False,False,other,749483.14,False
+Art Supplies > Coloring & Drawing > Crayons | TX1 FL1,CA,0.02640574683012621,7.00561167227834,True,True,both_eligible,689054.4400000001,False
+Art Supplies > Coloring & Drawing > Crayons | TX1 FL1,TX,0.049434461246256556,7.00561167227834,True,True,both_eligible,689054.4400000001,False
+Art Supplies > Coloring & Drawing > Drawing Pads & Sketchbooks | TX0 FL0,CA,-0.10119019555473283,4.974641148325358,False,False,other,1331205.08,False
+Art Supplies > Coloring & Drawing > Drawing Pads & Sketchbooks | TX0 FL0,TX,-0.050449922087903436,4.974641148325358,False,False,other,1331205.08,False
+Art Supplies > Crafting > Clay & Modeling | TX0 FL0,CA,-0.13024391237334654,1.8760765550239236,False,False,other,413951.13,False
+Art Supplies > Crafting > Clay & Modeling | TX0 FL0,TX,0.26489951119495686,1.8760765550239236,False,False,other,413951.13,False
+Art Supplies > Crafting > Craft Kits | TX0 FL0,CA,-0.0071054595060350695,7.44736842105263,False,False,other,2393559.59,False
+Art Supplies > Crafting > Craft Kits | TX0 FL0,TX,-0.11642393101852333,7.44736842105263,False,False,other,2393559.59,False
+Art Supplies > Crafting > Craft Supplies | TX0 FL0,CA,-0.15895438834579412,3.119528619528619,False,False,other,411062.81,False
+Art Supplies > Crafting > Craft Supplies | TX0 FL0,TX,-0.1470487039836003,3.119528619528619,False,False,other,411062.81,False
+Art Supplies > Crafting > Stencils & Letters | TX0 FL0,CA,-0.19367220032813734,6.743062200956938,False,False,other,927706.83,False
+Art Supplies > Crafting > Stencils & Letters | TX0 FL0,TX,-0.07320958101689845,6.743062200956938,False,False,other,927706.83,False
+Art Supplies > Crafting > Stickers | TX0 FL0,CA,-0.07684132511150765,4.437149270482603,False,False,other,617337.13,False
+Art Supplies > Crafting > Stickers | TX0 FL0,TX,-0.018105512537652413,4.437149270482603,False,False,other,617337.13,False
+Art Supplies > Painting Supplies > Acrylic & Tempera Paints | TX0 FL0,CA,-0.32176532627795135,3.281339712918661,False,False,other,376613.45,False
+Art Supplies > Painting Supplies > Acrylic & Tempera Paints | TX0 FL0,TX,-0.1638687906012231,3.281339712918661,False,False,other,376613.45,False
+Art Supplies > Painting Supplies > Paint Brushes | TX0 FL0,CA,-0.2549574692923617,1.509569377990431,False,False,other,226541.55000000002,False
+Art Supplies > Painting Supplies > Paint Brushes | TX0 FL0,TX,-0.06641630020745437,1.509569377990431,False,False,other,226541.55000000002,False
+Breakroom > Beverages > Energy & Nutrition Drinks | TX0 FL0,CA,-0.1120477948403873,7.283389450056117,False,False,nonseasonal_control,1008438.45,False
+Breakroom > Beverages > Energy & Nutrition Drinks | TX0 FL0,TX,-0.07329694839423184,7.283389450056117,False,False,nonseasonal_control,1008438.45,False
+Breakroom > Beverages > Soda | TX0 FL0,CA,-0.06462660487177954,18.48428731762065,False,False,nonseasonal_control,1209697.59,False
+Breakroom > Beverages > Soda | TX0 FL0,TX,0.019215472019036048,18.48428731762065,False,False,nonseasonal_control,1209697.59,False
+Breakroom > Beverages > Tea | TX0 FL0,CA,-0.10923737970645675,1.3153110047846894,False,False,nonseasonal_control,188657.16,False
+Breakroom > Beverages > Tea | TX0 FL0,TX,-0.030524683696859733,1.3153110047846894,False,False,nonseasonal_control,188657.16,False
+Breakroom > Beverages > Water | TX0 FL0,CA,0.024813614377356998,9.735885167464115,False,False,nonseasonal_control,1401529.16,False
+Breakroom > Beverages > Water | TX0 FL0,TX,0.03833190969352118,9.735885167464115,False,False,nonseasonal_control,1401529.16,False
+Breakroom > Candy & Snacks > Chips & Pretzels | TX0 FL0,CA,0.13887725841868553,5.135802469135803,False,False,nonseasonal_control,486184.1,False
+Breakroom > Candy & Snacks > Chips & Pretzels | TX0 FL0,TX,0.001094403287955542,5.135802469135803,False,False,nonseasonal_control,486184.1,False
+Breakroom > Candy & Snacks > Chocolate & Caramels | TX0 FL0,CA,-0.04327765283560139,18.93602693602693,False,False,nonseasonal_control,1750669.34,False
+Breakroom > Candy & Snacks > Chocolate & Caramels | TX0 FL0,TX,-0.01615084786204965,18.93602693602693,False,False,nonseasonal_control,1750669.34,False
+Breakroom > Candy & Snacks > Crackers | TX0 FL0,CA,0.05495701938151859,1.8462401795735126,False,False,nonseasonal_control,179159.55,False
+Breakroom > Candy & Snacks > Crackers | TX0 FL0,TX,0.03174707215950234,1.8462401795735126,False,False,nonseasonal_control,179159.55,False
+Breakroom > Candy & Snacks > Gum & Mints | TX0 FL0,CA,0.007305397122191817,7.365319865319864,False,False,nonseasonal_control,742342.21,False
+Breakroom > Candy & Snacks > Gum & Mints | TX0 FL0,TX,-0.055596883972518885,7.365319865319864,False,False,nonseasonal_control,742342.21,False
+Breakroom > Candy & Snacks > Hard Candy | TX0 FL0,CA,-0.05001745598193766,3.9205741626794253,False,False,nonseasonal_control,399217.89,False
+Breakroom > Candy & Snacks > Hard Candy | TX0 FL0,TX,-0.06182658842163208,3.9205741626794253,False,False,nonseasonal_control,399217.89,False
+Breakroom > Candy & Snacks > Licorice & Gummy Snacks | TX0 FL0,CA,0.009992735457945823,10.061167227833893,False,False,nonseasonal_control,915204.2999999999,False
+Breakroom > Candy & Snacks > Licorice & Gummy Snacks | TX0 FL0,TX,-0.054890826561817124,10.061167227833893,False,False,nonseasonal_control,915204.2999999999,False
+Breakroom > Candy & Snacks > Nuts & Bars | TX0 FL0,CA,0.2465927085539172,1.3872053872053873,False,False,nonseasonal_control,341539.96,False
+Breakroom > Candy & Snacks > Nuts & Bars | TX0 FL0,TX,0.07831205964504157,1.3872053872053873,False,False,nonseasonal_control,341539.96,False
+Breakroom > Coffee & Coffee Supplies > Coffee | TX0 FL0,CA,-0.04312221562170282,6.9392344497607645,False,False,nonseasonal_control,2485812.76,False
+Breakroom > Coffee & Coffee Supplies > Coffee | TX0 FL0,TX,0.036786439864651244,6.9392344497607645,False,False,nonseasonal_control,2485812.76,False
+"Breakroom > Cups, Plates & Cutlery > Cups | TX0 FL0",CA,0.19794385675831988,1.7430622009569376,False,False,nonseasonal_control,457771.02,False
+"Breakroom > Cups, Plates & Cutlery > Cups | TX0 FL0",TX,0.09797804756714626,1.7430622009569376,False,False,nonseasonal_control,457771.02,False
+"Breakroom > Cups, Plates & Cutlery > Dinnerware | TX0 FL0",CA,,,False,False,nonseasonal_control,49.99,False
+"Breakroom > Cups, Plates & Cutlery > Dinnerware | TX0 FL0",TX,,,False,False,nonseasonal_control,49.99,False
+"Breakroom > Cups, Plates & Cutlery > Food Storage | TX0 FL0",CA,-0.12978075375048473,1.69377990430622,False,False,nonseasonal_control,380425.91,False
+"Breakroom > Cups, Plates & Cutlery > Food Storage | TX0 FL0",TX,-0.00938255857504855,1.69377990430622,False,False,nonseasonal_control,380425.91,False
+"Breakroom > Cups, Plates & Cutlery > Plates | TX0 FL0",CA,-0.6863431956840826,1.4607843137254901,False,False,nonseasonal_control,144416.5,False
+"Breakroom > Cups, Plates & Cutlery > Plates | TX0 FL0",TX,-0.03617975571492149,1.4607843137254901,False,False,nonseasonal_control,144416.5,False
+"Breakroom > Cups, Plates & Cutlery > Water Bottles | TX0 FL0",CA,-0.3728962703781886,3.082775119617225,False,False,nonseasonal_control,1122394.38,False
+"Breakroom > Cups, Plates & Cutlery > Water Bottles | TX0 FL0",TX,-0.18180698602859313,3.082775119617225,False,False,nonseasonal_control,1122394.38,False
+Breakroom > First Aid > Medicine | TX0 FL0,CA,-0.13299987056669113,1.0667789001122334,False,False,nonseasonal_control,150785.21000000002,False
+Breakroom > First Aid > Medicine | TX0 FL0,TX,0.07508141366740378,1.0667789001122334,False,False,nonseasonal_control,150785.21000000002,False
+"Breakroom > Party Supplies > Gift Wrap, Bags, & Tissue Paper | TX0 FL0",CA,,,False,False,nonseasonal_control,18.96,False
+"Breakroom > Party Supplies > Gift Wrap, Bags, & Tissue Paper | TX0 FL0",TX,,,False,False,nonseasonal_control,18.96,False
+Breakroom > Party Supplies > Party Decorations | TX0 FL0,CA,,,False,False,nonseasonal_control,3575.25,False
+Breakroom > Party Supplies > Party Decorations | TX0 FL0,TX,,,False,False,nonseasonal_control,3575.25,False
+Cleaning > Air Fresheners > Air Fresheners | TX0 FL0,CA,0.08745882107368197,3.212918660287082,False,False,nonseasonal_control,407983.77,False
+Cleaning > Air Fresheners > Air Fresheners | TX0 FL0,TX,0.10141460221932475,3.212918660287082,False,False,nonseasonal_control,407983.77,False
+Cleaning > Cleaning Supplies > All-Purpose Cleaners | TX0 FL0,CA,0.5964048047205428,1.1320574162679427,False,False,nonseasonal_control,148272.93,False
+Cleaning > Cleaning Supplies > All-Purpose Cleaners | TX0 FL0,TX,0.7492883249273479,1.1320574162679427,False,False,nonseasonal_control,148272.93,False
+Cleaning > Cleaning Supplies > Cleaning Wipes | TX0 FL0,CA,-0.031055567728332123,3.897607655502394,False,False,nonseasonal_control,750944.5700000001,False
+Cleaning > Cleaning Supplies > Cleaning Wipes | TX0 FL0,TX,0.0764468060253492,3.897607655502394,False,False,nonseasonal_control,750944.5700000001,False
+Cleaning > Cleaning Supplies > Furniture Cleaners | TX0 FL0,CA,,,False,False,nonseasonal_control,101.58,False
+Cleaning > Cleaning Supplies > Furniture Cleaners | TX0 FL0,TX,,,False,False,nonseasonal_control,101.58,False
+Cleaning > Cleaning Tools > Floor Care | TX0 FL0,CA,-0.08211603045557359,1.0028708133971291,False,False,nonseasonal_control,194061.59,False
+Cleaning > Cleaning Tools > Floor Care | TX0 FL0,TX,-0.05884882712377404,1.0028708133971291,False,False,nonseasonal_control,194061.59,False
+Cleaning > Cleaning Tools > Laundry Organizers | TX0 FL0,CA,,,False,False,nonseasonal_control,44.74,False
+Cleaning > Cleaning Tools > Laundry Organizers | TX0 FL0,TX,,,False,False,nonseasonal_control,44.74,False
+Cleaning > Cleaning Tools > Spray Bottles | TX0 FL0,CA,,,False,False,nonseasonal_control,7038.129999999999,False
+Cleaning > Cleaning Tools > Spray Bottles | TX0 FL0,TX,,,False,False,nonseasonal_control,7038.129999999999,False
+Cleaning > Facial Tissues > Facial Tissues | TX0 FL0,CA,-0.14857359776121157,2.4535885167464113,False,False,nonseasonal_control,579009.03,False
+Cleaning > Facial Tissues > Facial Tissues | TX0 FL0,TX,0.010099920856128708,2.4535885167464113,False,False,nonseasonal_control,579009.03,False
+Cleaning > Facility Supplies > Flashlights & Emergency Products | TX0 FL0,CA,-0.37919143016979684,2.204784688995215,False,False,nonseasonal_control,316656.56,False
+Cleaning > Facility Supplies > Flashlights & Emergency Products | TX0 FL0,TX,0.03756618694533574,2.204784688995215,False,False,nonseasonal_control,316656.56,False
+Cleaning > Facility Supplies > Key Control & Locks | TX0 FL0,CA,-0.07871985882382339,2.0559808612440196,False,False,nonseasonal_control,447288.43,False
+Cleaning > Facility Supplies > Key Control & Locks | TX0 FL0,TX,-0.11861981508259378,2.0559808612440196,False,False,nonseasonal_control,447288.43,False
+Cleaning > Facility Supplies > Surface Protectors | TX0 FL0,CA,,,False,False,nonseasonal_control,265.82,False
+Cleaning > Facility Supplies > Surface Protectors | TX0 FL0,TX,,,False,False,nonseasonal_control,265.82,False
+Cleaning > Hand Sanitizers > Hand Sanitizers | TX0 FL0,CA,-0.09754838265844612,2.856902356902357,False,False,nonseasonal_control,597408.9099999999,False
+Cleaning > Hand Sanitizers > Hand Sanitizers | TX0 FL0,TX,0.0388395683951136,2.856902356902357,False,False,nonseasonal_control,597408.9099999999,False
+Cleaning > Hand Soap > Hand Soap | TX0 FL0,CA,-0.28114392779995995,2.1832535885167466,False,False,nonseasonal_control,192997.16999999998,False
+Cleaning > Hand Soap > Hand Soap | TX0 FL0,TX,-0.01977347233427329,2.1832535885167466,False,False,nonseasonal_control,192997.16999999998,False
+Cleaning > Medical Supplies > Medical Furniture | TX0 FL0,CA,,,False,False,nonseasonal_control,42.79,False
+Cleaning > Medical Supplies > Medical Furniture | TX0 FL0,TX,,,False,False,nonseasonal_control,42.79,False
+Cleaning > Medical Supplies > Medical Wear | TX0 FL0,CA,,,False,False,nonseasonal_control,14.69,False
+Cleaning > Medical Supplies > Medical Wear | TX0 FL0,TX,,,False,False,nonseasonal_control,14.69,False
+Cleaning > Medical Supplies > Mobility Aids | TX0 FL0,CA,,,False,False,nonseasonal_control,580.56,False
+Cleaning > Medical Supplies > Mobility Aids | TX0 FL0,TX,,,False,False,nonseasonal_control,580.56,False
+Cleaning > Medical Supplies > Patient Care | TX0 FL0,CA,-0.03964084025551229,1.5982042648709318,False,False,nonseasonal_control,123404.48000000001,False
+Cleaning > Medical Supplies > Patient Care | TX0 FL0,TX,-0.008549651509633466,1.5982042648709318,False,False,nonseasonal_control,123404.48000000001,False
+Cleaning > Paper Towels > Paper Towels | TX0 FL0,CA,0.04877175977318665,5.3186602870813395,False,False,nonseasonal_control,1504830.89,False
+Cleaning > Paper Towels > Paper Towels | TX0 FL0,TX,-0.09924590356041935,5.3186602870813395,False,False,nonseasonal_control,1504830.89,False
+Cleaning > Personal Care > Dental Care | TX0 FL0,CA,0.33951085466310293,1.6090909090909091,False,False,nonseasonal_control,63956.59,False
+Cleaning > Personal Care > Dental Care | TX0 FL0,TX,0.02933789032277412,1.6090909090909091,False,False,nonseasonal_control,63956.59,False
+Cleaning > Personal Care > Hair Care | TX0 FL0,CA,0.08203549694521572,1.660287081339713,False,False,nonseasonal_control,155432.36000000002,False
+Cleaning > Personal Care > Hair Care | TX0 FL0,TX,-0.1481781034323142,1.660287081339713,False,False,nonseasonal_control,155432.36000000002,False
+Cleaning > Restroom Supplies > Bath Tissue Dispensers | TX0 FL0,CA,,,False,False,nonseasonal_control,69.97,False
+Cleaning > Restroom Supplies > Bath Tissue Dispensers | TX0 FL0,TX,,,False,False,nonseasonal_control,69.97,False
+Cleaning > Restroom Supplies > Paper Towel Dispensers | TX0 FL0,CA,,,False,False,nonseasonal_control,94.96,False
+Cleaning > Restroom Supplies > Paper Towel Dispensers | TX0 FL0,TX,,,False,False,nonseasonal_control,94.96,False
+Cleaning > Safety & Security > Eye Protection | TX0 FL0,CA,-0.3137892190925778,6.767464114832535,False,False,nonseasonal_control,1206953.57,False
+Cleaning > Safety & Security > Eye Protection | TX0 FL0,TX,-0.11563446443871006,6.767464114832535,False,False,nonseasonal_control,1206953.57,False
+Cleaning > Safety & Security > Traffic Safety | TX0 FL0,CA,,,False,False,nonseasonal_control,55.29,False
+Cleaning > Safety & Security > Traffic Safety | TX0 FL0,TX,,,False,False,nonseasonal_control,55.29,False
+Cleaning > Toilet Paper > Toilet Paper | TX0 FL0,CA,-0.105628001069637,3.3,False,False,nonseasonal_control,1620084.28,False
+Cleaning > Toilet Paper > Toilet Paper | TX0 FL0,TX,-0.25073986176931634,3.3,False,False,nonseasonal_control,1620084.28,False
+Cleaning > Tools & Equipment > Hand Tools | TX0 FL0,CA,-0.3264379853368442,1.9354066985645937,False,False,nonseasonal_control,500866.55,False
+Cleaning > Tools & Equipment > Hand Tools | TX0 FL0,TX,-0.12325127978243511,1.9354066985645937,False,False,nonseasonal_control,500866.55,False
+Cleaning > Trash Cans & Bags > Recycle Bins | TX0 FL0,CA,0.025717455439314266,1.4325358851674643,False,False,nonseasonal_control,558541.66,False
+Cleaning > Trash Cans & Bags > Recycle Bins | TX0 FL0,TX,0.0875352364439756,1.4325358851674643,False,False,nonseasonal_control,558541.66,False
+Cleaning > Trash Cans & Bags > Trash Bags | TX0 FL0,CA,-0.018545417008055176,2.0679425837320573,False,False,nonseasonal_control,1001803.39,False
+Cleaning > Trash Cans & Bags > Trash Bags | TX0 FL0,TX,0.058931467127870715,2.0679425837320573,False,False,nonseasonal_control,1001803.39,False
+Cleaning > Trash Cans & Bags > Trash Cans | TX0 FL0,CA,-0.09574492320317159,1.3125701459034795,False,False,nonseasonal_control,352378.79,False
+Cleaning > Trash Cans & Bags > Trash Cans | TX0 FL0,TX,-0.09354546573073519,1.3125701459034795,False,False,nonseasonal_control,352378.79,False
+Computers & Accessories > Computer Accessories > Computer Cleaning Supplies | TX0 FL0,CA,0.0699023418548399,6.2020202020202015,False,False,other,901608.66,False
+Computers & Accessories > Computer Accessories > Computer Cleaning Supplies | TX0 FL0,TX,0.38786486445756774,6.2020202020202015,False,False,other,901608.66,False
+Computers & Accessories > Computer Accessories > Computer Speakers & Headsets | TX0 FL1,CA,-0.5139230035792233,2.7415329768270946,False,True,fl_only_tech_other,1742867.29,False
+Computers & Accessories > Computer Accessories > Computer Speakers & Headsets | TX0 FL1,TX,-0.16673465166397006,2.7415329768270946,False,True,fl_only_tech_other,1742867.29,False
+Computers & Accessories > Computer Accessories > Laptop Accessories | TX0 FL0,CA,-0.15452957896539388,4.498217468805703,False,False,other,4052294.83,False
+Computers & Accessories > Computer Accessories > Laptop Accessories | TX0 FL0,TX,0.005931903020415574,4.498217468805703,False,False,other,4052294.83,False
+Computers & Accessories > Computer Accessories > Mice & Keyboards | TX0 FL1,CA,-0.1015444651380411,30.117224880382768,False,True,fl_only_tech_other,17081534.61,False
+Computers & Accessories > Computer Accessories > Mice & Keyboards | TX0 FL1,TX,-0.07190397116410457,30.117224880382768,False,True,fl_only_tech_other,17081534.61,False
+Computers & Accessories > Computer Accessories > Webcams | TX0 FL1,CA,-0.2033805575619807,1.2674641148325358,False,True,fl_only_tech_other,1197352.73,False
+Computers & Accessories > Computer Accessories > Webcams | TX0 FL1,TX,-0.22830773529086335,1.2674641148325358,False,True,fl_only_tech_other,1197352.73,False
+Computers & Accessories > Computer Cards & Components > Computer Cases | TX0 FL0,CA,,,False,False,other,68.99,False
+Computers & Accessories > Computer Cards & Components > Computer Cases | TX0 FL0,TX,,,False,False,other,68.99,False
+Computers & Accessories > Computer Cards & Components > Motherboards | TX0 FL0,CA,,,False,False,other,587.99,False
+Computers & Accessories > Computer Cards & Components > Motherboards | TX0 FL0,TX,,,False,False,other,587.99,False
+Computers & Accessories > Computer Cards & Components > Server Memory | TX0 FL0,CA,,,False,False,other,343.99,False
+Computers & Accessories > Computer Cards & Components > Server Memory | TX0 FL0,TX,,,False,False,other,343.99,False
+Computers & Accessories > Data Storage & Media > Hard Drives | TX0 FL1,CA,-0.41657122347444653,6.423351158645278,False,True,fl_only_tech_other,8532667.69,False
+Computers & Accessories > Data Storage & Media > Hard Drives | TX0 FL1,TX,-0.07897737497970025,6.423351158645278,False,True,fl_only_tech_other,8532667.69,False
+Computers & Accessories > Data Storage & Media > Media | TX0 FL1,CA,-0.6441220645525552,4.042105263157894,False,True,fl_only_tech_other,1087772.35,False
+Computers & Accessories > Data Storage & Media > Media | TX0 FL1,TX,-0.2459662549512024,4.042105263157894,False,True,fl_only_tech_other,1087772.35,False
+Computers & Accessories > Data Storage & Media > USB Flash Drives | TX0 FL1,CA,-0.13158095117921878,19.0,False,True,fl_only_tech_other,7710264.75,False
+Computers & Accessories > Data Storage & Media > USB Flash Drives | TX0 FL1,TX,-0.0809621201812405,19.0,False,True,fl_only_tech_other,7710264.75,False
+Computers & Accessories > Desktop Computers > Computer Towers | TX0 FL1,CA,-0.20490917777133344,1.016042780748663,False,True,fl_only_tech_other,7743870.399999999,False
+Computers & Accessories > Desktop Computers > Computer Towers | TX0 FL1,TX,0.1055665867483715,1.016042780748663,False,True,fl_only_tech_other,7743870.399999999,False
+Computers & Accessories > Desktop Computers > Refurbished Desktops | TX0 FL1,CA,,,False,True,fl_only_tech_other,219.99,False
+Computers & Accessories > Desktop Computers > Refurbished Desktops | TX0 FL1,TX,,,False,True,fl_only_tech_other,219.99,False
+Computers & Accessories > Ink & Toner > Ink & Toner | TX0 FL1,CA,-0.11471502015398767,236.1392344497608,False,True,fl_only_ink,306950297.68,False
+Computers & Accessories > Ink & Toner > Ink & Toner | TX0 FL1,TX,-0.016474348704077352,236.1392344497608,False,True,fl_only_ink,306950297.68,False
+Computers & Accessories > Laptop Computers > Business Laptops | TX0 FL1,CA,,,False,True,fl_only_tech_other,19697.9,False
+Computers & Accessories > Laptop Computers > Business Laptops | TX0 FL1,TX,,,False,True,fl_only_tech_other,19697.9,False
+Computers & Accessories > Laptop Computers > PC Laptops | TX0 FL1,CA,-0.13594509963446066,2.348484848484848,False,True,fl_only_tech_other,13570543.07,False
+Computers & Accessories > Laptop Computers > PC Laptops | TX0 FL1,TX,0.004011501536015816,2.348484848484848,False,True,fl_only_tech_other,13570543.07,False
+Computers & Accessories > Monitors & Accessories > Computer Monitors | TX0 FL1,CA,0.011990493692481285,1.0468899521531099,False,True,fl_only_tech_other,2542568.17,False
+Computers & Accessories > Monitors & Accessories > Computer Monitors | TX0 FL1,TX,0.06993029973285703,1.0468899521531099,False,True,fl_only_tech_other,2542568.17,False
+Computers & Accessories > Monitors & Accessories > Gaming Monitors | TX0 FL1,CA,-0.13208781320428098,1.4331550802139037,False,True,fl_only_tech_other,3862222.98,False
+Computers & Accessories > Monitors & Accessories > Gaming Monitors | TX0 FL1,TX,-0.25134346419391435,1.4331550802139037,False,True,fl_only_tech_other,3862222.98,False
+Computers & Accessories > Monitors & Accessories > Monitor Stands | TX0 FL0,CA,-0.3142689018011775,1.6345811051693404,False,False,other,906661.46,False
+Computers & Accessories > Monitors & Accessories > Monitor Stands | TX0 FL0,TX,-0.14918889275499647,1.6345811051693404,False,False,other,906661.46,False
+Computers & Accessories > Printers > All-In-One Printers | TX0 FL1,CA,,,False,True,fl_only_tech_other,999.0,False
+Computers & Accessories > Printers > All-In-One Printers | TX0 FL1,TX,,,False,True,fl_only_tech_other,999.0,False
+Computers & Accessories > Printers > Inkjet Printers | TX0 FL1,CA,-0.10183237167323894,10.714795008912656,False,True,fl_only_tech_other,35584238.11,False
+Computers & Accessories > Printers > Inkjet Printers | TX0 FL1,TX,-0.07390630612941165,10.714795008912656,False,True,fl_only_tech_other,35584238.11,False
+Computers & Accessories > Printers > Laser Printers | TX0 FL1,CA,-0.21272493951867003,4.683732057416268,False,True,fl_only_tech_other,25413274.65,False
+Computers & Accessories > Printers > Laser Printers | TX0 FL1,TX,-0.10190454410558708,4.683732057416268,False,True,fl_only_tech_other,25413274.65,False
+Computers & Accessories > Printers > Supertank Printers | TX0 FL1,CA,-0.25732388771524767,2.3529411764705888,False,True,fl_only_tech_other,16053368.54,False
+Computers & Accessories > Printers > Supertank Printers | TX0 FL1,TX,-0.0824071142693206,2.3529411764705888,False,True,fl_only_tech_other,16053368.54,False
+"Computers & Accessories > Software > Antivirus, Security & Utilities Software | TX0 FL1",CA,-0.45684725907084167,1.588235294117647,False,True,fl_only_tech_other,1045650.09,False
+"Computers & Accessories > Software > Antivirus, Security & Utilities Software | TX0 FL1",TX,0.10564471269324915,1.588235294117647,False,True,fl_only_tech_other,1045650.09,False
+Computers & Accessories > Software > Finance & Legal Software | TX0 FL1,CA,-0.28765160065135187,2.3484848484848486,False,True,fl_only_tech_other,1696733.59,False
+Computers & Accessories > Software > Finance & Legal Software | TX0 FL1,TX,-0.049622613167831675,2.3484848484848486,False,True,fl_only_tech_other,1696733.59,False
+Computers & Accessories > Tablets & Accessories > Apple Accessories | TX0 FL0,CA,,,False,False,other,39.99,False
+Computers & Accessories > Tablets & Accessories > Apple Accessories | TX0 FL0,TX,,,False,False,other,39.99,False
+Computers & Accessories > Tablets & Accessories > Tablet Accessories | TX0 FL0,CA,-0.41466682734276605,2.723707664884136,False,False,bts_ineligible,1140285.85,False
+Computers & Accessories > Tablets & Accessories > Tablet Accessories | TX0 FL0,TX,-0.2332344854696239,2.723707664884136,False,False,bts_ineligible,1140285.85,False
+Electronics > Audio > Audio Accessories | TX0 FL0,CA,0.016501468893887372,1.1995215311004785,False,False,other,285951.88,False
+Electronics > Audio > Audio Accessories | TX0 FL0,TX,0.06958174397109973,1.1995215311004785,False,False,other,285951.88,False
+Electronics > Audio > Headphones | TX0 FL1,CA,-0.4274824014229308,11.196078431372548,False,True,fl_only_tech_other,4436381.26,False
+Electronics > Audio > Headphones | TX0 FL1,TX,-0.17167960705473873,11.196078431372548,False,True,fl_only_tech_other,4436381.26,False
+Electronics > Batteries & Power Protection > Alkaline Batteries | TX0 FL0,CA,0.0494116256057971,10.332057416267943,False,False,other,4006364.5300000003,True
+Electronics > Batteries & Power Protection > Alkaline Batteries | TX0 FL0,TX,0.03110573755279073,10.332057416267943,False,False,other,4006364.5300000003,True
+Electronics > Batteries & Power Protection > Chargers & Adapters | TX0 FL0,CA,-0.14188875381465071,17.289473684210527,False,False,other,6544680.39,False
+Electronics > Batteries & Power Protection > Chargers & Adapters | TX0 FL0,TX,-0.04554685531748931,17.289473684210527,False,False,other,6544680.39,False
+Electronics > Batteries & Power Protection > Power & Surge Protectors | TX0 FL0,CA,-0.1933949489649182,5.052188552188553,False,False,other,1907877.1300000001,False
+Electronics > Batteries & Power Protection > Power & Surge Protectors | TX0 FL0,TX,-0.043899471438930915,5.052188552188553,False,False,other,1907877.1300000001,False
+Electronics > Batteries & Power Protection > UPS Battery Backup Accessories | TX0 FL0,CA,,,False,False,other,660.98,False
+Electronics > Batteries & Power Protection > UPS Battery Backup Accessories | TX0 FL0,TX,,,False,False,other,660.98,False
+"Electronics > Batteries & Power Protection > Watch, Calculator & Specialty Batteries | TX0 FL0",CA,0.1309170807395003,2.677033492822967,False,False,other,524238.82999999996,False
+"Electronics > Batteries & Power Protection > Watch, Calculator & Specialty Batteries | TX0 FL0",TX,-0.03889231707020401,2.677033492822967,False,False,other,524238.82999999996,False
+Electronics > Cameras & Camcorders > Camera Accessories | TX0 FL0,CA,-0.4229214061820895,1.0398428731762068,False,False,other,266288.01,False
+Electronics > Cameras & Camcorders > Camera Accessories | TX0 FL0,TX,-0.09514724701374039,1.0398428731762068,False,False,other,266288.01,False
+Electronics > Cameras & Camcorders > Camera Memory Cards | TX0 FL0,CA,-0.18468684668241586,4.242105263157895,False,False,other,2859195.33,False
+Electronics > Cameras & Camcorders > Camera Memory Cards | TX0 FL0,TX,-0.12986978318231462,4.242105263157895,False,False,other,2859195.33,False
+Electronics > Cameras & Camcorders > Digital Picture Frames | TX0 FL0,CA,,,False,False,other,238.99,False
+Electronics > Cameras & Camcorders > Digital Picture Frames | TX0 FL0,TX,,,False,False,other,238.99,False
+Electronics > Car Electronics & GPS > GPS Accessories | TX0 FL0,CA,,,False,False,other,239.91,False
+Electronics > Car Electronics & GPS > GPS Accessories | TX0 FL0,TX,,,False,False,other,239.91,False
+Electronics > Networking & Cables > Cables | TX0 FL1,CA,-0.15062137763686154,21.234449760765546,False,True,fl_only_tech_other,6810478.7700000005,False
+Electronics > Networking & Cables > Cables | TX0 FL1,TX,-0.04516394989154787,21.234449760765546,False,True,fl_only_tech_other,6810478.7700000005,False
+Electronics > Networking & Cables > KVM Switches & Accessories | TX0 FL0,CA,,,False,False,other,51.99,False
+Electronics > Networking & Cables > KVM Switches & Accessories | TX0 FL0,TX,,,False,False,other,51.99,False
+Electronics > Networking & Cables > Network Switches & Hubs | TX0 FL1,CA,-0.5008799319458543,1.0819964349376114,False,True,fl_only_tech_other,772972.16,False
+Electronics > Networking & Cables > Network Switches & Hubs | TX0 FL1,TX,0.01374904126460108,1.0819964349376114,False,True,fl_only_tech_other,772972.16,False
+Electronics > Networking & Cables > Print Servers | TX0 FL0,CA,,,False,False,other,71.99,False
+Electronics > Networking & Cables > Print Servers | TX0 FL0,TX,,,False,False,other,71.99,False
+"Electronics > Networking & Cables > USB Hubs, Adapters & Switches | TX0 FL1",CA,-0.21007248043961746,2.2620320855614975,False,True,fl_only_tech_other,962256.65,False
+"Electronics > Networking & Cables > USB Hubs, Adapters & Switches | TX0 FL1",TX,0.18485741590551463,2.2620320855614975,False,True,fl_only_tech_other,962256.65,False
+Electronics > Networking & Cables > Wired Adapters & Routers | TX0 FL1,CA,-0.31842030408327865,3.1622103386809273,False,True,fl_only_tech_other,1617315.65,False
+Electronics > Networking & Cables > Wired Adapters & Routers | TX0 FL1,TX,0.011410528101961748,3.1622103386809273,False,True,fl_only_tech_other,1617315.65,False
+Electronics > Networking & Cables > Wireless Networking | TX0 FL1,CA,-0.3408470894312501,4.033868092691623,False,True,fl_only_tech_other,3833699.85,False
+Electronics > Networking & Cables > Wireless Networking | TX0 FL1,TX,0.07811069405431703,4.033868092691623,False,True,fl_only_tech_other,3833699.85,False
+Electronics > Office Equipment > Calculators | TX0 FL1,CA,-0.28675319833108254,1.0695847362514028,False,True,fl_only_tech_other,3517148.16,False
+Electronics > Office Equipment > Calculators | TX0 FL1,TX,-0.33944195729137283,1.0695847362514028,False,True,fl_only_tech_other,3517148.16,False
+Electronics > Office Equipment > Calculators | TX1 FL1,CA,-0.1499694290776435,5.528229665071771,True,True,both_eligible,3251940.55,False
+Electronics > Office Equipment > Calculators | TX1 FL1,TX,-0.09893124353426139,5.528229665071771,True,True,both_eligible,3251940.55,False
+Electronics > Office Equipment > Scanners & Accessories | TX0 FL1,CA,-0.5776491718000534,1.5730837789661316,False,True,fl_only_tech_other,5393978.64,False
+Electronics > Office Equipment > Scanners & Accessories | TX0 FL1,TX,-0.19801922584253473,1.5730837789661316,False,True,fl_only_tech_other,5393978.64,False
+Electronics > Office Equipment > Shredders | TX0 FL0,CA,-0.12789847341476027,4.094276094276093,False,False,nonseasonal_control,6964660.82,False
+Electronics > Office Equipment > Shredders | TX0 FL0,TX,0.010886780165621973,4.094276094276093,False,False,nonseasonal_control,6964660.82,False
+Electronics > Office Equipment > Time Clocks | TX0 FL0,CA,-0.6131198032842756,2.271836007130125,False,False,nonseasonal_control,1950871.3800000001,False
+Electronics > Office Equipment > Time Clocks | TX0 FL0,TX,-0.1401333966088265,2.271836007130125,False,False,nonseasonal_control,1950871.3800000001,False
+Electronics > Phones & Accessories > Cell Phone Accessories | TX0 FL0,CA,-0.6567384156519824,5.1951871657754,False,False,other,1896535.54,False
+Electronics > Phones & Accessories > Cell Phone Accessories | TX0 FL0,TX,-0.21577834205939106,5.1951871657754,False,False,other,1896535.54,False
+Electronics > Phones & Accessories > Phone Accessories | TX0 FL0,CA,-0.31324194284169815,2.5746411483253593,False,False,other,661462.87,False
+Electronics > Phones & Accessories > Phone Accessories | TX0 FL0,TX,-0.21943275054521305,2.5746411483253593,False,False,other,661462.87,False
+Electronics > Phones & Accessories > Single-Line Phones | TX0 FL0,CA,-0.4832376672471611,1.151196172248804,False,False,nonseasonal_control,1496162.25,False
+Electronics > Phones & Accessories > Single-Line Phones | TX0 FL0,TX,0.1483487572111506,1.151196172248804,False,False,nonseasonal_control,1496162.25,False
+Electronics > Smart Home > Energy Management | TX0 FL0,CA,,,False,False,other,677.0699999999999,False
+Electronics > Smart Home > Energy Management | TX0 FL0,TX,,,False,False,other,677.0699999999999,False
+Electronics > Smart Home > Home Access | TX0 FL0,CA,,,False,False,other,637.96,False
+Electronics > Smart Home > Home Access | TX0 FL0,TX,,,False,False,other,637.96,False
+Electronics > TVs & Home Theater > Satellite Radios & Accessories | TX0 FL0,CA,,,False,False,other,49.99,False
+Electronics > TVs & Home Theater > Satellite Radios & Accessories | TX0 FL0,TX,,,False,False,other,49.99,False
+Electronics > Wearable Technology > Fitness Bands | TX0 FL0,CA,,,False,False,other,15.8,False
+Electronics > Wearable Technology > Fitness Bands | TX0 FL0,TX,,,False,False,other,15.8,False
+Furniture > Bookcases > Wood Bookcases | TX0 FL0,CA,-0.3752906078904621,1.2032085561497323,False,False,nonseasonal_control,2419268.39,False
+Furniture > Bookcases > Wood Bookcases | TX0 FL0,TX,-0.13896359229551458,1.2032085561497323,False,False,nonseasonal_control,2419268.39,False
+Furniture > Carts & Stands > Carts | TX0 FL0,CA,-0.15112576755581703,2.301435406698565,False,False,nonseasonal_control,2000273.1099999999,False
+Furniture > Carts & Stands > Carts | TX0 FL0,TX,0.06494578214502056,2.301435406698565,False,False,nonseasonal_control,2000273.1099999999,False
+Furniture > Chair Mats & Floor Mats > Chair Mats | TX0 FL0,CA,-0.11712887280159429,5.585858585858585,False,False,nonseasonal_control,7115522.32,False
+Furniture > Chair Mats & Floor Mats > Chair Mats | TX0 FL0,TX,-0.14874462164340746,5.585858585858585,False,False,nonseasonal_control,7115522.32,False
+Furniture > Chairs & Seating > Gaming Chairs | TX0 FL0,CA,-0.11019855568086084,1.1880570409982179,False,False,nonseasonal_control,7102204.4799999995,False
+Furniture > Chairs & Seating > Gaming Chairs | TX0 FL0,TX,0.06235671879940108,1.1880570409982179,False,False,nonseasonal_control,7102204.4799999995,False
+Furniture > Chairs & Seating > Office Chairs | TX0 FL0,CA,-0.0395169029850192,7.083778966131908,False,False,nonseasonal_control,40272990.37,False
+Furniture > Chairs & Seating > Office Chairs | TX0 FL0,TX,-0.0366040688895643,7.083778966131908,False,False,nonseasonal_control,40272990.37,False
+Furniture > Chairs & Seating > Sofas & Lounge Chairs | TX0 FL0,CA,,,False,False,nonseasonal_control,2118.9700000000003,False
+Furniture > Chairs & Seating > Sofas & Lounge Chairs | TX0 FL0,TX,,,False,False,nonseasonal_control,2118.9700000000003,False
+Furniture > Chairs & Seating > Stools | TX0 FL0,CA,,,False,False,nonseasonal_control,499.97,False
+Furniture > Chairs & Seating > Stools | TX0 FL0,TX,,,False,False,nonseasonal_control,499.97,False
+Furniture > Chairs & Seating > Task Chairs | TX0 FL0,CA,-0.20746006835727532,2.948306595365419,False,False,nonseasonal_control,6680814.56,False
+Furniture > Chairs & Seating > Task Chairs | TX0 FL0,TX,-0.17168613773541064,2.948306595365419,False,False,nonseasonal_control,6680814.56,False
+Furniture > Cubicle Systems > Portable Partitions | TX0 FL0,CA,,,False,False,nonseasonal_control,3019.25,False
+Furniture > Cubicle Systems > Portable Partitions | TX0 FL0,TX,,,False,False,nonseasonal_control,3019.25,False
+Furniture > Desks > Active Workstations | TX0 FL0,CA,,,False,False,nonseasonal_control,837.98,False
+Furniture > Desks > Active Workstations | TX0 FL0,TX,,,False,False,nonseasonal_control,837.98,False
+Furniture > Desks > Computer Desks | TX0 FL0,CA,-0.25471228940189256,1.000891265597148,False,False,nonseasonal_control,5126225.31,False
+Furniture > Desks > Computer Desks | TX0 FL0,TX,-0.15589682925603432,1.000891265597148,False,False,nonseasonal_control,5126225.31,False
+Furniture > File Cabinets > File Cabinets | TX0 FL0,CA,-0.5663824621547576,4.115864527629234,False,False,nonseasonal_control,9551654.58,False
+Furniture > File Cabinets > File Cabinets | TX0 FL0,TX,-0.32783867278127143,4.115864527629234,False,False,nonseasonal_control,9551654.58,False
+Furniture > Furniture Accessories > Furniture Repair | TX0 FL0,CA,,,False,False,nonseasonal_control,657.98,False
+Furniture > Furniture Accessories > Furniture Repair | TX0 FL0,TX,,,False,False,nonseasonal_control,657.98,False
+Furniture > Furniture Collections > Home & Small Office Collections | TX0 FL0,CA,,,False,False,nonseasonal_control,391.99,False
+Furniture > Furniture Collections > Home & Small Office Collections | TX0 FL0,TX,,,False,False,nonseasonal_control,391.99,False
+Furniture > Lamps & Lighting > Lamps | TX0 FL0,CA,-0.3894884555212208,3.0181818181818185,False,False,nonseasonal_control,1987782.78,False
+Furniture > Lamps & Lighting > Lamps | TX0 FL0,TX,-0.23392669796296928,3.0181818181818185,False,False,nonseasonal_control,1987782.78,False
+Furniture > Office Decor > Area Rugs | TX0 FL0,CA,,,False,False,nonseasonal_control,109448.67,False
+Furniture > Office Decor > Area Rugs | TX0 FL0,TX,,,False,False,nonseasonal_control,109448.67,False
+Furniture > Office Decor > Clocks | TX0 FL0,CA,-0.3927505793601055,1.4100478468899518,False,False,nonseasonal_control,361229.91,False
+Furniture > Office Decor > Clocks | TX0 FL0,TX,-0.1697324918636124,1.4100478468899518,False,False,nonseasonal_control,361229.91,False
+Furniture > Office Decor > Frames | TX0 FL0,CA,-0.10946902044519397,6.896650717703347,False,False,nonseasonal_control,1894598.54,False
+Furniture > Office Decor > Frames | TX0 FL0,TX,-0.08740540358807702,6.896650717703347,False,False,nonseasonal_control,1894598.54,False
+Furniture > Tables > Drafting Tables | TX0 FL0,CA,,,False,False,nonseasonal_control,1995.96,False
+Furniture > Tables > Drafting Tables | TX0 FL0,TX,,,False,False,nonseasonal_control,1995.96,False
+Office Supplies > Art & Crafting > Clay & Modeling | TX0 FL0,CA,,,False,False,other,370.85,False
+Office Supplies > Art & Crafting > Clay & Modeling | TX0 FL0,TX,,,False,False,other,370.85,False
+Office Supplies > Bags & Luggage > Backpacks | TX0 FL0,CA,-0.4553509104960427,1.3306595365418892,False,False,price_cap_excluded,1997856.09,False
+Office Supplies > Bags & Luggage > Backpacks | TX0 FL0,TX,-0.23023368920626264,1.3306595365418892,False,False,price_cap_excluded,1997856.09,False
+Office Supplies > Bags & Luggage > Backpacks | TX1 FL1,CA,-0.20109298139997428,4.758467023172906,True,True,both_eligible,5365227.29,False
+Office Supplies > Bags & Luggage > Backpacks | TX1 FL1,TX,-0.09556892782340287,4.758467023172906,True,True,both_eligible,5365227.29,False
+Office Supplies > Bags & Luggage > Briefcases & Padfolios | TX0 FL0,CA,-0.18731402904048644,4.456327985739751,False,False,other,4058613.82,False
+Office Supplies > Bags & Luggage > Briefcases & Padfolios | TX0 FL0,TX,-0.16066942412006435,4.456327985739751,False,False,other,4058613.82,False
+Office Supplies > Bags & Luggage > Laptop Bags & Cases | TX0 FL0,CA,-0.595822243652765,4.583778966131906,False,False,bts_ineligible,3969367.84,False
+Office Supplies > Bags & Luggage > Laptop Bags & Cases | TX0 FL0,TX,-0.1808962017411242,4.583778966131906,False,False,bts_ineligible,3969367.84,False
+Office Supplies > Bags & Luggage > Luggage & Travel Accessories | TX0 FL0,CA,-0.10374799785939365,5.233014354066987,False,False,other,2084843.44,False
+Office Supplies > Bags & Luggage > Luggage & Travel Accessories | TX0 FL0,TX,-0.10787131492355573,5.233014354066987,False,False,other,2084843.44,False
+Office Supplies > Bags & Luggage > Lunch Bags | TX1 FL1,CA,-0.322419185486571,1.590017825311943,True,True,both_eligible,609288.71,False
+Office Supplies > Bags & Luggage > Lunch Bags | TX1 FL1,TX,-0.01596963443714683,1.590017825311943,True,True,both_eligible,609288.71,False
+Office Supplies > Bags & Luggage > Messenger Bags | TX0 FL0,CA,,,False,False,price_cap_excluded,46464.07,False
+Office Supplies > Bags & Luggage > Messenger Bags | TX0 FL0,TX,,,False,False,price_cap_excluded,46464.07,False
+Office Supplies > Basic Supplies > Letter Openers | TX0 FL0,CA,-0.22903181402331224,1.2031425364758699,False,False,other,151648.06,False
+Office Supplies > Basic Supplies > Letter Openers | TX0 FL0,TX,-0.21570429494398735,1.2031425364758699,False,False,other,151648.06,False
+"Office Supplies > Basic Supplies > Magnets, Tacks & Push Pins | TX0 FL0",CA,-0.030155544115936225,5.119528619528619,False,False,other,765175.05,False
+"Office Supplies > Basic Supplies > Magnets, Tacks & Push Pins | TX0 FL0",TX,-0.07807756057874829,5.119528619528619,False,False,other,765175.05,False
+"Office Supplies > Basic Supplies > Paper Clips, Binder Clips & Fasteners | TX0 FL0",CA,-0.022182702907168297,23.061167227833895,False,False,bts_ineligible,3828726.29,False
+"Office Supplies > Basic Supplies > Paper Clips, Binder Clips & Fasteners | TX0 FL0",TX,-0.01376245590384624,23.061167227833895,False,False,bts_ineligible,3828726.29,False
+"Office Supplies > Basic Supplies > Paper Punches, Cutters & Folding Machines | TX0 FL0",CA,-0.059492985854816424,7.271043771043771,False,False,other,3418686.78,False
+"Office Supplies > Basic Supplies > Paper Punches, Cutters & Folding Machines | TX0 FL0",TX,-0.06072691375162634,7.271043771043771,False,False,other,3418686.78,False
+Office Supplies > Basic Supplies > Rubber Bands | TX0 FL0,CA,-0.0029247539291269165,9.240669856459329,False,False,other,1354498.35,False
+Office Supplies > Basic Supplies > Rubber Bands | TX0 FL0,TX,-0.013604332075032428,9.240669856459329,False,False,other,1354498.35,False
+"Office Supplies > Basic Supplies > Rulers, Yardsticks & Tape Measures | TX1 FL1",CA,0.011972927777227277,6.615600448933784,True,True,both_eligible,994822.25,False
+"Office Supplies > Basic Supplies > Rulers, Yardsticks & Tape Measures | TX1 FL1",TX,-0.04619242016143996,6.615600448933784,True,True,both_eligible,994822.25,False
+Office Supplies > Basic Supplies > Scissors | TX1 FL1,CA,0.015036792934687217,7.215488215488216,True,True,both_eligible,1768927.31,False
+Office Supplies > Basic Supplies > Scissors | TX1 FL1,TX,-0.023734274351807756,7.215488215488216,True,True,both_eligible,1768927.31,False
+Office Supplies > Basic Supplies > Stamps & Stamp Pads | TX0 FL0,CA,-0.4531990222158143,10.943062200956938,False,False,other,1955067.04,False
+Office Supplies > Basic Supplies > Stamps & Stamp Pads | TX0 FL0,TX,-0.23166203998052992,10.943062200956938,False,False,other,1955067.04,False
+Office Supplies > Basic Supplies > Staplers & Staples | TX0 FL1,CA,-0.023862050507890115,21.799043062200955,False,True,fl_only_tech_other,5185158.61,False
+Office Supplies > Basic Supplies > Staplers & Staples | TX0 FL1,TX,-0.06976677118660063,21.799043062200955,False,True,fl_only_tech_other,5185158.61,False
+Office Supplies > Binders & Accessories > Binder Accessories | TX0 FL0,CA,0.05033987700629311,7.847923681257014,False,False,bts_ineligible,1178922.01,False
+Office Supplies > Binders & Accessories > Binder Accessories | TX0 FL0,TX,0.028793106102617025,7.847923681257014,False,False,bts_ineligible,1178922.01,False
+Office Supplies > Binders & Accessories > Binders | TX1 FL0,CA,,,True,False,tx_only,242.46,False
+Office Supplies > Binders & Accessories > Binders | TX1 FL0,TX,,,True,False,tx_only,242.46,False
+Office Supplies > Binders & Accessories > Binders | TX1 FL1,CA,-0.011406813069785401,53.688552188552194,True,True,both_eligible,13705335.92,False
+Office Supplies > Binders & Accessories > Binders | TX1 FL1,TX,-0.05376039941317781,53.688552188552194,True,True,both_eligible,13705335.92,False
+Office Supplies > Binders & Accessories > Binding | TX0 FL0,CA,-0.17521222069147735,1.445632798573975,False,False,other,811054.47,False
+Office Supplies > Binders & Accessories > Binding | TX0 FL0,TX,-0.20743617920746138,1.445632798573975,False,False,other,811054.47,False
+Office Supplies > Binders & Accessories > Clipboards | TX0 FL0,CA,-0.09190289299028169,10.444444444444441,False,False,bts_ineligible,3325817.22,False
+Office Supplies > Binders & Accessories > Clipboards | TX0 FL0,TX,-0.00826741659624633,10.444444444444441,False,False,bts_ineligible,3325817.22,False
+Office Supplies > Binders & Accessories > Dividers & Tabs | TX0 FL0,CA,0.007145900201264406,31.632996632996626,False,False,bts_ineligible,7154439.08,False
+Office Supplies > Binders & Accessories > Dividers & Tabs | TX0 FL0,TX,0.01350522704372466,31.632996632996626,False,False,bts_ineligible,7154439.08,False
+Office Supplies > Binders & Accessories > Report Covers & Portfolios | TX0 FL0,CA,-0.0686363492243296,11.207070707070708,False,False,bts_ineligible,2047000.48,False
+Office Supplies > Binders & Accessories > Report Covers & Portfolios | TX0 FL0,TX,-0.09415368636774234,11.207070707070708,False,False,bts_ineligible,2047000.48,False
+Office Supplies > Binders & Accessories > Sheet Protectors | TX0 FL0,CA,-0.003517358694893835,15.934904601571269,False,False,bts_ineligible,4646326.51,False
+Office Supplies > Binders & Accessories > Sheet Protectors | TX0 FL0,TX,-0.058955669700176,15.934904601571269,False,False,bts_ineligible,4646326.51,False
+Office Supplies > Business Forms & Bookkeeping > Business Forms | TX0 FL0,CA,-0.16441442238665843,16.359147025813694,False,False,nonseasonal_control,4214276.94,False
+Office Supplies > Business Forms & Bookkeeping > Business Forms | TX0 FL0,TX,-0.10494094916645128,16.359147025813694,False,False,nonseasonal_control,4214276.94,False
+Office Supplies > Business Forms & Bookkeeping > Employee Management | TX0 FL0,CA,-0.39898853162261794,2.2887700534759357,False,False,nonseasonal_control,627290.89,False
+Office Supplies > Business Forms & Bookkeeping > Employee Management | TX0 FL0,TX,-0.14592868418285088,2.2887700534759357,False,False,nonseasonal_control,627290.89,False
+Office Supplies > Business Forms & Bookkeeping > Financial Bookkeeping | TX0 FL0,CA,-0.3194132595003325,6.825311942959002,False,False,nonseasonal_control,2335394.61,False
+Office Supplies > Business Forms & Bookkeeping > Financial Bookkeeping | TX0 FL0,TX,-0.11265722040092702,6.825311942959002,False,False,nonseasonal_control,2335394.61,False
+Office Supplies > Business Forms & Bookkeeping > Legal Forms | TX0 FL0,CA,-0.08271466153674654,4.017703349282296,False,False,nonseasonal_control,1977796.73,False
+Office Supplies > Business Forms & Bookkeeping > Legal Forms | TX0 FL0,TX,0.03523736351425333,4.017703349282296,False,False,nonseasonal_control,1977796.73,False
+Office Supplies > Business Forms & Bookkeeping > Tax Forms | TX0 FL0,CA,0.37079426980958574,1.7249657064471877,False,False,nonseasonal_control,2364074.0300000003,False
+Office Supplies > Business Forms & Bookkeeping > Tax Forms | TX0 FL0,TX,0.8564524660148752,1.7249657064471877,False,False,nonseasonal_control,2364074.0300000003,False
+Office Supplies > Calendars & Planners > Calendar Refills & Bases | TX0 FL0,CA,,,False,False,other,10828.29,False
+Office Supplies > Calendars & Planners > Calendar Refills & Bases | TX0 FL0,TX,,,False,False,other,10828.29,False
+Office Supplies > Calendars & Planners > Calendars | TX0 FL0,CA,-0.05851160905540325,18.96167557932264,False,False,other,6772484.71,False
+Office Supplies > Calendars & Planners > Calendars | TX0 FL0,TX,0.014578696113456163,18.96167557932264,False,False,other,6772484.71,False
+Office Supplies > Calendars & Planners > Organizer Accessories | TX0 FL0,CA,-0.13866422558979336,3.892156862745098,False,False,other,985699.62,False
+Office Supplies > Calendars & Planners > Organizer Accessories | TX0 FL0,TX,-0.04518023384428313,3.892156862745098,False,False,other,985699.62,False
+Office Supplies > Calendars & Planners > Organizer Refills | TX0 FL0,CA,-0.4222688600650107,3.053475935828878,False,False,other,1489510.19,False
+Office Supplies > Calendars & Planners > Organizer Refills | TX0 FL0,TX,-0.13174146783556173,3.053475935828878,False,False,other,1489510.19,False
+Office Supplies > Calendars & Planners > Planners | TX0 FL0,CA,-0.3474032816189653,31.053475935828875,False,False,bts_ineligible,16694065.14,False
+Office Supplies > Calendars & Planners > Planners | TX0 FL0,TX,-0.15268386052563088,31.053475935828875,False,False,bts_ineligible,16694065.14,False
+Office Supplies > Desk Accessories > Business Card Holders | TX0 FL0,CA,-0.03018520383009568,5.140852974186308,False,False,other,479967.24,False
+Office Supplies > Desk Accessories > Business Card Holders | TX0 FL0,TX,-0.04726343401169697,5.140852974186308,False,False,other,479967.24,False
+Office Supplies > Desk Accessories > Desk Organizers | TX0 FL0,CA,-0.13559319636957284,7.547846889952154,False,False,bts_ineligible,1758095.68,False
+Office Supplies > Desk Accessories > Desk Organizers | TX0 FL0,TX,-0.040218965752922664,7.547846889952154,False,False,bts_ineligible,1758095.68,False
+Office Supplies > Desk Accessories > Desk Pads | TX0 FL0,CA,-0.09916524262203569,1.3569377990430624,False,False,other,812856.69,False
+Office Supplies > Desk Accessories > Desk Pads | TX0 FL0,TX,-0.1411003404448078,1.3569377990430624,False,False,other,812856.69,False
+Office Supplies > Desk Accessories > Desk Trays | TX0 FL0,CA,-0.22026877355491492,2.7153110047846893,False,False,other,715881.78,False
+Office Supplies > Desk Accessories > Desk Trays | TX0 FL0,TX,-0.13804768128927153,2.7153110047846893,False,False,other,715881.78,False
+Office Supplies > Desk Accessories > Drawer Organizers | TX0 FL0,CA,0.04238821585685071,1.1790123456790125,False,False,other,267177.33999999997,False
+Office Supplies > Desk Accessories > Drawer Organizers | TX0 FL0,TX,-0.03977195166231817,1.1790123456790125,False,False,other,267177.33999999997,False
+Office Supplies > Desk Accessories > File Organizers | TX0 FL0,CA,-0.2151634918294653,4.609090909090909,False,False,other,1798509.68,False
+Office Supplies > Desk Accessories > File Organizers | TX0 FL0,TX,-0.11985029974361039,4.609090909090909,False,False,other,1798509.68,False
+Office Supplies > Desk Accessories > Magazine Holders | TX0 FL0,CA,-0.2779428612059894,2.27177033492823,False,False,other,648172.99,False
+Office Supplies > Desk Accessories > Magazine Holders | TX0 FL0,TX,-0.16757786023449212,2.27177033492823,False,False,other,648172.99,False
+Office Supplies > Desk Accessories > Wall Files | TX0 FL0,CA,-0.06856191101080433,1.939393939393939,False,False,other,810786.7999999999,False
+Office Supplies > Desk Accessories > Wall Files | TX0 FL0,TX,-0.12927948671536882,1.939393939393939,False,False,other,810786.7999999999,False
+Office Supplies > Drafting > Drafting Pencils | TX0 FL0,CA,0.17638463066047072,1.3002244668911336,False,False,other,389881.67,False
+Office Supplies > Drafting > Drafting Pencils | TX0 FL0,TX,0.07287400965668223,1.3002244668911336,False,False,other,389881.67,False
+Office Supplies > Drafting > Drafting Tools & Kits | TX0 FL0,CA,-0.169932147755973,1.9631578947368427,False,False,other,407090.67,False
+Office Supplies > Drafting > Drafting Tools & Kits | TX0 FL0,TX,-0.029824162437349866,1.9631578947368427,False,False,other,407090.67,False
+Office Supplies > Filing & Folders > Classification Folders | TX0 FL0,CA,-0.19802708383133874,1.0186602870813397,False,False,other,909598.02,False
+Office Supplies > Filing & Folders > Classification Folders | TX0 FL0,TX,-0.23852962855417126,1.0186602870813397,False,False,other,909598.02,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX0 FL0,CA,,,False,False,price_cap_excluded,1179.62,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX0 FL0,TX,,,False,False,price_cap_excluded,1179.62,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX1 FL0,CA,,,True,False,tx_only,3502.33,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX1 FL0,TX,,,True,False,tx_only,3502.33,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX1 FL1,CA,-0.005562770397442088,20.61387559808612,True,True,both_eligible,6742715.04,False
+Office Supplies > Filing & Folders > Expanding File Folders | TX1 FL1,TX,-0.0944273298876754,20.61387559808612,True,True,both_eligible,6742715.04,False
+Office Supplies > Filing & Folders > File Folders | TX1 FL1,CA,-0.011514609407323087,18.386124401913875,True,True,both_eligible,7855901.4,False
+Office Supplies > Filing & Folders > File Folders | TX1 FL1,TX,-0.07061412538650767,18.386124401913875,True,True,both_eligible,7855901.4,False
+Office Supplies > Filing & Folders > Filing Accessories | TX0 FL0,CA,-0.08883775144996864,2.601571268237935,False,False,other,1237237.3,False
+Office Supplies > Filing & Folders > Filing Accessories | TX0 FL0,TX,-0.14855079938774488,2.601571268237935,False,False,other,1237237.3,False
+Office Supplies > Filing & Folders > Hanging File Folders | TX0 FL0,CA,-0.01992934043307687,9.696969696969695,False,False,other,4626517.54,False
+Office Supplies > Filing & Folders > Hanging File Folders | TX0 FL0,TX,-0.06332531008409784,9.696969696969695,False,False,other,4626517.54,False
+Office Supplies > Filing & Folders > Pocket Folders | TX1 FL1,CA,0.07608852302180988,63.85016835016834,True,True,both_eligible,3136060.02,False
+Office Supplies > Filing & Folders > Pocket Folders | TX1 FL1,TX,0.038933963079575945,63.85016835016834,True,True,both_eligible,3136060.02,False
+Office Supplies > Labels & Label Makers > Address Labels | TX0 FL0,CA,-0.16189275727976724,7.942760942760944,False,False,nonseasonal_control,4245076.8,False
+Office Supplies > Labels & Label Makers > Address Labels | TX0 FL0,TX,-0.12906405427976095,7.942760942760944,False,False,nonseasonal_control,4245076.8,False
+Office Supplies > Labels & Label Makers > Color-Coding & Round Labels | TX0 FL0,CA,-0.006456913053240351,5.498316498316498,False,False,nonseasonal_control,2229902.81,False
+Office Supplies > Labels & Label Makers > Color-Coding & Round Labels | TX0 FL0,TX,-0.01579057529794107,5.498316498316498,False,False,nonseasonal_control,2229902.81,False
+Office Supplies > Labels & Label Makers > Filing Labels | TX0 FL0,CA,-0.19933990503935498,2.3688995215311,False,False,nonseasonal_control,797223.72,False
+Office Supplies > Labels & Label Makers > Filing Labels | TX0 FL0,TX,-0.07763375422564106,2.3688995215311,False,False,nonseasonal_control,797223.72,False
+Office Supplies > Labels & Label Makers > Full-Sheet Labels | TX0 FL0,CA,-0.30551841809518576,2.176076555023924,False,False,nonseasonal_control,956370.47,False
+Office Supplies > Labels & Label Makers > Full-Sheet Labels | TX0 FL0,TX,-0.19994153473435472,2.176076555023924,False,False,nonseasonal_control,956370.47,False
+Office Supplies > Labels & Label Makers > Label Holders | TX0 FL0,CA,,,False,False,nonseasonal_control,71.82,False
+Office Supplies > Labels & Label Makers > Label Holders | TX0 FL0,TX,,,False,False,nonseasonal_control,71.82,False
+Office Supplies > Labels & Label Makers > Label Maker Tapes | TX0 FL0,CA,-0.19209181622421612,12.379349046015712,False,False,nonseasonal_control,4935550.61,False
+Office Supplies > Labels & Label Makers > Label Maker Tapes | TX0 FL0,TX,-0.08951243503312187,12.379349046015712,False,False,nonseasonal_control,4935550.61,False
+Office Supplies > Labels & Label Makers > Label Makers | TX0 FL0,CA,-0.23362164691769013,3.038755980861244,False,False,nonseasonal_control,3245135.02,False
+Office Supplies > Labels & Label Makers > Label Makers | TX0 FL0,TX,-0.1868663496683744,3.038755980861244,False,False,nonseasonal_control,3245135.02,False
+Office Supplies > Labels & Label Makers > Name Badges & Holders | TX0 FL0,CA,-0.13517313519110108,12.118406285072952,False,False,nonseasonal_control,5010890.24,False
+Office Supplies > Labels & Label Makers > Name Badges & Holders | TX0 FL0,TX,-0.10590491727071447,12.118406285072952,False,False,nonseasonal_control,5010890.24,False
+Office Supplies > Labels & Label Makers > Shipping Labels | TX0 FL0,CA,-0.2542486605523677,7.987093153759821,False,False,nonseasonal_control,4104647.94,False
+Office Supplies > Labels & Label Makers > Shipping Labels | TX0 FL0,TX,-0.10066419048045344,7.987093153759821,False,False,nonseasonal_control,4104647.94,False
+Office Supplies > Labels & Label Makers > Standard Labels | TX0 FL0,CA,-0.10104335706433686,7.777777777777777,False,False,nonseasonal_control,2471908.16,False
+Office Supplies > Labels & Label Makers > Standard Labels | TX0 FL0,TX,-0.09311491076943333,7.777777777777777,False,False,nonseasonal_control,2471908.16,False
+Office Supplies > Laminating > Laminating Machines | TX0 FL0,CA,-0.20232896582297327,1.110549943883277,False,False,other,1488295.53,False
+Office Supplies > Laminating > Laminating Machines | TX0 FL0,TX,-0.17627051642977837,1.110549943883277,False,False,other,1488295.53,False
+Office Supplies > Laminating > Laminating Supplies | TX0 FL0,CA,0.04547027363627728,6.572390572390574,False,False,other,3710208.88,False
+Office Supplies > Laminating > Laminating Supplies | TX0 FL0,TX,0.10924820127948068,6.572390572390574,False,False,other,3710208.88,False
+"Office Supplies > Mailing, Packing & Shipping > Envelopes | TX0 FL0",CA,-0.04603671305342895,31.448933782267112,False,False,nonseasonal_control,16189260.45,False
+"Office Supplies > Mailing, Packing & Shipping > Envelopes | TX0 FL0",TX,-0.05068936295595883,31.448933782267112,False,False,nonseasonal_control,16189260.45,False
+"Office Supplies > Mailing, Packing & Shipping > Industrial Shipping Supplies | TX0 FL0",CA,-0.03569588142690916,2.5022446689113353,False,False,nonseasonal_control,656579.5,False
+"Office Supplies > Mailing, Packing & Shipping > Industrial Shipping Supplies | TX0 FL0",TX,-0.09535900895800908,2.5022446689113353,False,False,nonseasonal_control,656579.5,False
+"Office Supplies > Mailing, Packing & Shipping > Mailers | TX0 FL0",CA,0.09945654614488071,11.093779904306219,False,False,nonseasonal_control,4301775.28,False
+"Office Supplies > Mailing, Packing & Shipping > Mailers | TX0 FL0",TX,-0.023814796815060643,11.093779904306219,False,False,nonseasonal_control,4301775.28,False
+"Office Supplies > Mailing, Packing & Shipping > Packing Materials | TX0 FL0",CA,0.1198664861757987,10.520574162679425,False,False,nonseasonal_control,4506170.38,False
+"Office Supplies > Mailing, Packing & Shipping > Packing Materials | TX0 FL0",TX,0.03939628381026988,10.520574162679425,False,False,nonseasonal_control,4506170.38,False
+"Office Supplies > Mailing, Packing & Shipping > Packing Tape | TX0 FL0",CA,0.057252682319239925,20.675119617224883,False,False,nonseasonal_control,5508906.649999999,False
+"Office Supplies > Mailing, Packing & Shipping > Packing Tape | TX0 FL0",TX,0.03927610892112732,20.675119617224883,False,False,nonseasonal_control,5508906.649999999,False
+"Office Supplies > Mailing, Packing & Shipping > Postage Stamps | TX0 FL0",CA,0.0645136657442283,10.468013468013467,False,False,nonseasonal_control,11785506.2,False
+"Office Supplies > Mailing, Packing & Shipping > Postage Stamps | TX0 FL0",TX,0.007086945646862075,10.468013468013467,False,False,nonseasonal_control,11785506.2,False
+"Office Supplies > Mailing, Packing & Shipping > Shipping & Moving Boxes | TX0 FL0",CA,0.17932640315017928,19.808612440191386,False,False,nonseasonal_control,4130471.81,False
+"Office Supplies > Mailing, Packing & Shipping > Shipping & Moving Boxes | TX0 FL0",TX,0.07867441475674491,19.808612440191386,False,False,nonseasonal_control,4130471.81,False
+Office Supplies > Presentation Boards > Board Accessories | TX0 FL0,CA,0.054745388549265944,5.2940516273849605,False,False,other,1130794.48,False
+Office Supplies > Presentation Boards > Board Accessories | TX0 FL0,TX,0.014055999505811212,5.2940516273849605,False,False,other,1130794.48,False
+Office Supplies > Presentation Boards > Bulletin Boards | TX0 FL0,CA,-0.22350611111050056,1.921531100478469,False,False,other,1274028.44,False
+Office Supplies > Presentation Boards > Bulletin Boards | TX0 FL0,TX,-0.2517171783831834,1.921531100478469,False,False,other,1274028.44,False
+Office Supplies > Presentation Boards > Easels & Pads | TX0 FL0,CA,-0.060651316755644766,4.857463524130191,False,False,other,4686079.09,False
+Office Supplies > Presentation Boards > Easels & Pads | TX0 FL0,TX,-0.03788066799559635,4.857463524130191,False,False,other,4686079.09,False
+Office Supplies > Presentation Boards > Project & Display Boards | TX1 FL0,CA,,,True,False,tx_only,110.98,False
+Office Supplies > Presentation Boards > Project & Display Boards | TX1 FL0,TX,,,True,False,tx_only,110.98,False
+Office Supplies > Presentation Boards > Project & Display Boards | TX1 FL1,CA,0.09106715089584402,21.868421052631582,True,True,both_eligible,4529190.34,False
+Office Supplies > Presentation Boards > Project & Display Boards | TX1 FL1,TX,0.008392038381921374,21.868421052631582,True,True,both_eligible,4529190.34,False
+Office Supplies > Presentation Boards > Whiteboards & Dry-Erase Boards | TX0 FL0,CA,-0.18485358657053297,9.08361391694725,False,False,other,5835847.16,False
+Office Supplies > Presentation Boards > Whiteboards & Dry-Erase Boards | TX0 FL0,TX,-0.09675276337597566,9.08361391694725,False,False,other,5835847.16,False
+Office Supplies > Retail Store Supplies > Brochure Holders | TX0 FL0,CA,-0.1735147320230715,1.325311942959002,False,False,nonseasonal_control,357466.11,False
+Office Supplies > Retail Store Supplies > Brochure Holders | TX0 FL0,TX,-0.2196961477453882,1.325311942959002,False,False,nonseasonal_control,357466.11,False
+Office Supplies > Retail Store Supplies > Cash Boxes & Coin Handling | TX0 FL0,CA,-0.16075585462401554,7.567464114832536,False,False,nonseasonal_control,3267514.9299999997,False
+Office Supplies > Retail Store Supplies > Cash Boxes & Coin Handling | TX0 FL0,TX,-0.0955978423440011,7.567464114832536,False,False,nonseasonal_control,3267514.9299999997,False
+Office Supplies > Retail Store Supplies > Pricemarkers & Supplies | TX0 FL0,CA,-0.2289467675324139,1.432535885167464,False,False,nonseasonal_control,584054.45,False
+Office Supplies > Retail Store Supplies > Pricemarkers & Supplies | TX0 FL0,TX,0.12846562090315483,1.432535885167464,False,False,nonseasonal_control,584054.45,False
+"Office Supplies > Retail Store Supplies > Retail Bags, Gift Boxes & Accessories | TX0 FL0",CA,-0.6865728954402679,1.7070707070707072,False,False,nonseasonal_control,274508.91000000003,False
+"Office Supplies > Retail Store Supplies > Retail Bags, Gift Boxes & Accessories | TX0 FL0",TX,0.01993606196573544,1.7070707070707072,False,False,nonseasonal_control,274508.91000000003,False
+Office Supplies > Retail Store Supplies > Retail Sign Holders | TX0 FL0,CA,-0.21974385317235598,11.606060606060607,False,False,nonseasonal_control,2666422.95,False
+Office Supplies > Retail Store Supplies > Retail Sign Holders | TX0 FL0,TX,-0.18958360449005202,11.606060606060607,False,False,nonseasonal_control,2666422.95,False
+Office Supplies > Retail Store Supplies > Retail Signs | TX0 FL0,CA,-0.3226273759284611,2.6987522281639924,False,False,nonseasonal_control,681990.89,False
+Office Supplies > Retail Store Supplies > Retail Signs | TX0 FL0,TX,-0.09297608026125402,2.6987522281639924,False,False,nonseasonal_control,681990.89,False
+Office Supplies > Retail Store Supplies > Security | TX0 FL0,CA,0.09271053233907342,1.3372615039281703,False,False,nonseasonal_control,585544.3200000001,False
+Office Supplies > Retail Store Supplies > Security | TX0 FL0,TX,0.20629733574012366,1.3372615039281703,False,False,nonseasonal_control,585544.3200000001,False
+Office Supplies > Retail Store Supplies > Tags & Tickets | TX0 FL0,CA,-0.05430096231679229,3.8692480359147017,False,False,nonseasonal_control,1360310.81,False
+Office Supplies > Retail Store Supplies > Tags & Tickets | TX0 FL0,TX,-0.032246578498123964,3.8692480359147017,False,False,nonseasonal_control,1360310.81,False
+Office Supplies > Sticky Notes & Flags > Note Dispensers | TX0 FL0,CA,-0.15047004186307694,1.2749719416386083,False,False,other,367692.8,False
+Office Supplies > Sticky Notes & Flags > Note Dispensers | TX0 FL0,TX,-0.22686614487639176,1.2749719416386083,False,False,other,367692.8,False
+Office Supplies > Sticky Notes & Flags > Sticky Flags | TX0 FL0,CA,-0.035049456622456746,5.057239057239058,False,False,bts_ineligible,1056343.1,False
+Office Supplies > Sticky Notes & Flags > Sticky Flags | TX0 FL0,TX,0.018121597268239042,5.057239057239058,False,False,bts_ineligible,1056343.1,False
+Office Supplies > Sticky Notes & Flags > Sticky Notes | TX0 FL0,CA,-0.029707961176567623,25.493827160493826,False,False,bts_ineligible,7993608.28,False
+Office Supplies > Sticky Notes & Flags > Sticky Notes | TX0 FL0,TX,-0.022239033619058622,25.493827160493826,False,False,bts_ineligible,7993608.28,False
+Office Supplies > Sticky Notes & Flags > Sticky Tabs | TX0 FL0,CA,-0.05034443072782593,1.1032547699214363,False,False,bts_ineligible,153640.71000000002,False
+Office Supplies > Sticky Notes & Flags > Sticky Tabs | TX0 FL0,TX,-0.06849834251367659,1.1032547699214363,False,False,bts_ineligible,153640.71000000002,False
+Office Supplies > Storage > File Boxes | TX0 FL0,CA,0.016143746387619895,14.945566778900114,False,False,other,8048492.08,False
+Office Supplies > Storage > File Boxes | TX0 FL0,TX,0.006212292626634974,14.945566778900114,False,False,other,8048492.08,False
+Office Supplies > Storage > Plastic Storage Containers | TX0 FL0,CA,-0.020587608631330936,15.36644219977553,False,False,other,5653885.94,False
+Office Supplies > Storage > Plastic Storage Containers | TX0 FL0,TX,-0.017436103618154626,15.36644219977553,False,False,other,5653885.94,False
+Office Supplies > Storage > Storage Bins & Baskets | TX0 FL0,CA,-0.0645814959991502,3.6794258373205735,False,False,other,704036.06,False
+Office Supplies > Storage > Storage Bins & Baskets | TX0 FL0,TX,-0.031468872105760326,3.6794258373205735,False,False,other,704036.06,False
+Office Supplies > Storage > Storage Drawers & Carts | TX0 FL0,CA,-0.31739512601102826,1.0435406698564593,False,False,other,622877.49,False
+Office Supplies > Storage > Storage Drawers & Carts | TX0 FL0,TX,-0.18003952287503178,1.0435406698564593,False,False,other,622877.49,False
+Office Supplies > Tape & Adhesives > Glue | TX1 FL1,CA,-0.00413623449190105,12.885645933014354,True,True,both_eligible,1981479.03,False
+Office Supplies > Tape & Adhesives > Glue | TX1 FL1,TX,0.0448100055798727,12.885645933014354,True,True,both_eligible,1981479.03,False
+Office Supplies > Tape & Adhesives > Industrial Tape | TX0 FL0,CA,-0.2671087606847873,2.8181818181818175,False,False,other,506456.26,False
+Office Supplies > Tape & Adhesives > Industrial Tape | TX0 FL0,TX,-0.1939753873782046,2.8181818181818175,False,False,other,506456.26,False
+Office Supplies > Tape & Adhesives > Mounting Supplies | TX0 FL0,CA,-0.07983128795998737,17.929854096520764,False,False,other,4527295.58,False
+Office Supplies > Tape & Adhesives > Mounting Supplies | TX0 FL0,TX,0.009755314677580222,17.929854096520764,False,False,other,4527295.58,False
+Office Supplies > Tape & Adhesives > Office Tape | TX1 FL0,CA,,,True,False,tx_only,209.96,False
+Office Supplies > Tape & Adhesives > Office Tape | TX1 FL0,TX,,,True,False,tx_only,209.96,False
+Office Supplies > Tape & Adhesives > Office Tape | TX1 FL1,CA,-0.04192462486390492,12.102693602693602,True,True,both_eligible,3722069.61,False
+Office Supplies > Tape & Adhesives > Office Tape | TX1 FL1,TX,-0.021822507115375794,12.102693602693602,True,True,both_eligible,3722069.61,False
+Office Supplies > Tape & Adhesives > Tape Dispensers | TX0 FL0,CA,0.06691765623863936,2.258136924803591,False,False,other,565318.64,False
+Office Supplies > Tape & Adhesives > Tape Dispensers | TX0 FL0,TX,0.0440211423693765,2.258136924803591,False,False,other,565318.64,False
+Office Supplies > Writing Supplies > Correction Fluid & Tape | TX0 FL0,CA,-0.023405254193474473,10.376076555023927,False,False,bts_ineligible,2140019.16,False
+Office Supplies > Writing Supplies > Correction Fluid & Tape | TX0 FL0,TX,-0.021698403337596404,10.376076555023927,False,False,bts_ineligible,2140019.16,False
+Office Supplies > Writing Supplies > Erasers | TX1 FL1,CA,-0.06746396310560329,8.737934904601572,True,True,both_eligible,1088128.54,False
+Office Supplies > Writing Supplies > Erasers | TX1 FL1,TX,-0.07346824020044232,8.737934904601572,True,True,both_eligible,1088128.54,False
+Office Supplies > Writing Supplies > Markers | TX1 FL0,CA,,,True,False,tx_only,294.36,False
+Office Supplies > Writing Supplies > Markers | TX1 FL0,TX,,,True,False,tx_only,294.36,False
+Office Supplies > Writing Supplies > Markers | TX1 FL1,CA,0.0054392139483128,57.22615039281706,True,True,both_eligible,13229570.41,False
+Office Supplies > Writing Supplies > Markers | TX1 FL1,TX,-0.008324750862186989,57.22615039281706,True,True,both_eligible,13229570.41,False
+Office Supplies > Writing Supplies > Pencil Sharpeners | TX0 FL0,CA,,,False,False,price_cap_excluded,363.98,False
+Office Supplies > Writing Supplies > Pencil Sharpeners | TX0 FL0,TX,,,False,False,price_cap_excluded,363.98,False
+Office Supplies > Writing Supplies > Pencil Sharpeners | TX1 FL0,CA,-0.07977938507644833,6.242105263157893,True,False,tx_only,1140723.4,False
+Office Supplies > Writing Supplies > Pencil Sharpeners | TX1 FL0,TX,-0.044614660008214124,6.242105263157893,True,False,tx_only,1140723.4,False
+Office Supplies > Writing Supplies > Pencils | TX1 FL1,CA,-0.08315284798698458,30.21604938271605,True,True,both_eligible,6608035.32,False
+Office Supplies > Writing Supplies > Pencils | TX1 FL1,TX,-0.042638204390130344,30.21604938271605,True,True,both_eligible,6608035.32,False
+Office Supplies > Writing Supplies > Pens | TX1 FL1,CA,-0.06038373917272963,128.03254769921435,True,True,both_eligible,29149598.75,False
+Office Supplies > Writing Supplies > Pens | TX1 FL1,TX,-0.0405409028195471,128.03254769921435,True,True,both_eligible,29149598.75,False
+Paper > Art & Craft Paper > Construction Paper | TX1 FL1,CA,,,True,True,both_eligible,117.97000000000001,False
+Paper > Art & Craft Paper > Construction Paper | TX1 FL1,TX,,,True,True,both_eligible,117.97000000000001,False
+Paper > Cash Register & Thermal Rolls > Calculator Paper Rolls | TX0 FL0,CA,-0.1545854229031704,1.016273849607183,False,False,other,327757.18,False
+Paper > Cash Register & Thermal Rolls > Calculator Paper Rolls | TX0 FL0,TX,0.01690198541451443,1.016273849607183,False,False,other,327757.18,False
+Paper > Cash Register & Thermal Rolls > Cash Register & Thermal Paper Rolls | TX0 FL0,CA,-0.08733679956300161,4.251674641148325,False,False,other,3638133.98,False
+Paper > Cash Register & Thermal Rolls > Cash Register & Thermal Paper Rolls | TX0 FL0,TX,-0.027174041349705885,4.251674641148325,False,False,other,3638133.98,False
+Paper > Certificates & Covers > Certificates | TX0 FL0,CA,-0.007225607678215229,2.5785634118967455,False,False,other,714496.44,False
+Paper > Certificates & Covers > Certificates | TX0 FL0,TX,-0.0003711683983289027,2.5785634118967455,False,False,other,714496.44,False
+Paper > Copy & Printer Paper > Cardstock | TX0 FL0,CA,-0.10200183676238338,11.832772166105498,False,False,other,5004811.52,False
+Paper > Copy & Printer Paper > Cardstock | TX0 FL0,TX,-0.08347075984446829,11.832772166105498,False,False,other,5004811.52,False
+Paper > Copy & Printer Paper > Colored Paper | TX0 FL0,CA,,,False,False,price_cap_excluded,1025.94,False
+Paper > Copy & Printer Paper > Colored Paper | TX0 FL0,TX,,,False,False,price_cap_excluded,1025.94,False
+Paper > Copy & Printer Paper > Colored Paper | TX1 FL0,CA,-0.2988842134385127,7.453984287317621,True,False,tx_only,2507486.89,False
+Paper > Copy & Printer Paper > Colored Paper | TX1 FL0,TX,-0.22181796481654925,7.453984287317621,True,False,tx_only,2507486.89,False
+Paper > Copy & Printer Paper > Copy & Multipurpose Paper | TX0 FL0,CA,,,False,False,price_cap_excluded,3369.87,False
+Paper > Copy & Printer Paper > Copy & Multipurpose Paper | TX0 FL0,TX,,,False,False,price_cap_excluded,3369.87,False
+Paper > Copy & Printer Paper > Copy & Multipurpose Paper | TX1 FL0,CA,0.0016218679446403372,106.40861244019139,True,False,tx_only,51695583.56,False
+Paper > Copy & Printer Paper > Copy & Multipurpose Paper | TX1 FL0,TX,-0.028521164570669166,106.40861244019139,True,False,tx_only,51695583.56,False
+Paper > Copy & Printer Paper > Laser Printer Paper | TX0 FL0,CA,0.08672765931596187,6.658810325476992,False,False,other,4218411.5200000005,False
+Paper > Copy & Printer Paper > Laser Printer Paper | TX0 FL0,TX,0.08201242472595142,6.658810325476992,False,False,other,4218411.5200000005,False
+Paper > Filler & Graph Paper > Filler Paper | TX1 FL1,CA,-0.08975985143537452,6.228229665071772,True,True,both_eligible,1001748.09,False
+Paper > Filler & Graph Paper > Filler Paper | TX1 FL1,TX,-0.05814763357892702,6.228229665071772,True,True,both_eligible,1001748.09,False
+Paper > Index Cards > Index Cards | TX1 FL0,CA,-0.03946113210824899,14.328282828282825,True,False,tx_only,2834742.0,False
+Paper > Index Cards > Index Cards | TX1 FL0,TX,-0.06721850065051324,14.328282828282825,True,False,tx_only,2834742.0,False
+Paper > Invitations & Cards > DIY Business Cards | TX0 FL0,CA,,,False,False,other,59426.71,False
+Paper > Invitations & Cards > DIY Business Cards | TX0 FL0,TX,,,False,False,other,59426.71,False
+Paper > Invitations & Cards > Invitations | TX0 FL0,CA,,,False,False,other,1125.97,False
+Paper > Invitations & Cards > Invitations | TX0 FL0,TX,,,False,False,other,1125.97,False
+Paper > Invitations & Cards > Place Cards & Tent Cards | TX0 FL0,CA,,,False,False,other,37284.58,False
+Paper > Invitations & Cards > Place Cards & Tent Cards | TX0 FL0,TX,,,False,False,other,37284.58,False
+Paper > Invitations & Cards > Post Cards | TX0 FL0,CA,,,False,False,other,18549.079999999998,False
+Paper > Invitations & Cards > Post Cards | TX0 FL0,TX,,,False,False,other,18549.079999999998,False
+Paper > Notebooks & Pads > Composition Books | TX1 FL1,CA,-0.14858429259266456,20.781818181818178,True,True,both_eligible,3267185.76,False
+Paper > Notebooks & Pads > Composition Books | TX1 FL1,TX,-0.056315734095399236,20.781818181818178,True,True,both_eligible,3267185.76,False
+Paper > Notebooks & Pads > Discbound Note Taking Systems | TX0 FL0,CA,-0.2904616226953954,2.2718360071301245,False,False,other,2486102.67,False
+Paper > Notebooks & Pads > Discbound Note Taking Systems | TX0 FL0,TX,-0.07296293887737347,2.2718360071301245,False,False,other,2486102.67,False
+Paper > Notebooks & Pads > Journals & Diaries | TX0 FL0,CA,-0.060391995652774574,9.777777777777779,False,False,other,3182300.08,False
+Paper > Notebooks & Pads > Journals & Diaries | TX0 FL0,TX,-0.056554450366754314,9.777777777777779,False,False,other,3182300.08,False
+Paper > Notebooks & Pads > Memo & Scratch Pads | TX0 FL0,CA,0.09267925115189428,1.1555023923444976,False,False,other,207267.25,False
+Paper > Notebooks & Pads > Memo & Scratch Pads | TX0 FL0,TX,0.05373921894301377,1.1555023923444976,False,False,other,207267.25,False
+Paper > Notebooks & Pads > Newsprint | TX0 FL0,CA,,,False,False,other,44.49,False
+Paper > Notebooks & Pads > Newsprint | TX0 FL0,TX,,,False,False,other,44.49,False
+Paper > Notebooks & Pads > Spiral & Wireless Notebooks | TX1 FL0,CA,,,True,False,tx_only,123.98,False
+Paper > Notebooks & Pads > Spiral & Wireless Notebooks | TX1 FL0,TX,,,True,False,tx_only,123.98,False
+Paper > Notebooks & Pads > Spiral & Wireless Notebooks | TX1 FL1,CA,-0.030710192587155856,33.897306397306394,True,True,both_eligible,6363241.7700000005,False
+Paper > Notebooks & Pads > Spiral & Wireless Notebooks | TX1 FL1,TX,-0.03072183544164002,33.897306397306394,True,True,both_eligible,6363241.7700000005,False
+Paper > Notebooks & Pads > Steno Books | TX0 FL0,CA,-0.11578677927434478,1.6071829405162743,False,False,other,350917.58999999997,False
+Paper > Notebooks & Pads > Steno Books | TX0 FL0,TX,-0.07464376409635468,1.6071829405162743,False,False,other,350917.58999999997,False
+Paper > Notebooks & Pads > Writing Pads | TX1 FL0,CA,,,True,False,tx_only,56.49,False
+Paper > Notebooks & Pads > Writing Pads | TX1 FL0,TX,,,True,False,tx_only,56.49,False
+Paper > Notebooks & Pads > Writing Pads | TX1 FL1,CA,0.02266549262973991,22.28282828282828,True,True,both_eligible,5992828.32,False
+Paper > Notebooks & Pads > Writing Pads | TX1 FL1,TX,-0.009179488079319856,22.28282828282828,True,True,both_eligible,5992828.32,False
+Paper > Photo & Presentation Paper > Brochure & Presentation Paper | TX0 FL0,CA,-0.5624898938400159,1.4267942583732056,False,False,other,857431.61,False
+Paper > Photo & Presentation Paper > Brochure & Presentation Paper | TX0 FL0,TX,-0.3009724180688366,1.4267942583732056,False,False,other,857431.61,False
+Paper > Photo & Presentation Paper > Photo Printer Paper | TX0 FL0,CA,-0.2789755006825907,6.21818181818182,False,False,other,3284826.32,False
+Paper > Photo & Presentation Paper > Photo Printer Paper | TX0 FL0,TX,-0.08893910710144604,6.21818181818182,False,False,other,3284826.32,False
+Paper > Photo & Presentation Paper > Stationery & Resume Paper | TX0 FL0,CA,-0.11775990552788779,3.599887766554433,False,False,other,1749695.93,False
+Paper > Photo & Presentation Paper > Stationery & Resume Paper | TX0 FL0,TX,0.007055924121866307,3.599887766554433,False,False,other,1749695.93,False
+School Supplies > Instructional Resources > Classroom Reading & Writing | TX0 FL0,CA,0.16510699427437664,3.1980861244019136,False,False,other,424260.5,False
+School Supplies > Instructional Resources > Classroom Reading & Writing | TX0 FL0,TX,0.1492600296955257,3.1980861244019136,False,False,other,424260.5,False
+School Supplies > Instructional Resources > Classroom Teaching Resources | TX0 FL0,CA,-0.21293951552880797,5.472248803827751,False,False,other,1441644.44,False
+School Supplies > Instructional Resources > Classroom Teaching Resources | TX0 FL0,TX,-0.04447994392694821,5.472248803827751,False,False,other,1441644.44,False
+School Supplies > Teacher Supplies > Classroom Decorations | TX0 FL0,CA,-0.35458092868474533,3.7638146167557935,False,False,bts_ineligible,811178.81,False
+School Supplies > Teacher Supplies > Classroom Decorations | TX0 FL0,TX,-0.1077248594312508,3.7638146167557935,False,False,bts_ineligible,811178.81,False
+School Supplies > Teacher Supplies > Classroom Games & Rewards | TX0 FL0,CA,0.04436741164856564,11.07351290684624,False,False,other,4902799.86,False
+School Supplies > Teacher Supplies > Classroom Games & Rewards | TX0 FL0,TX,0.040522971814640985,11.07351290684624,False,False,other,4902799.86,False
+School Supplies > Teacher Supplies > Flash Cards | TX0 FL1,CA,-0.11252058990327396,2.0861244019138754,False,True,fl_only_tech_other,130378.64,False
+School Supplies > Teacher Supplies > Flash Cards | TX0 FL1,TX,-0.027377698381224613,2.0861244019138754,False,True,fl_only_tech_other,130378.64,False
+School Supplies > Teacher Supplies > Teacher Planners | TX0 FL0,CA,,,False,False,other,206.42,False
+School Supplies > Teacher Supplies > Teacher Planners | TX0 FL0,TX,,,False,False,other,206.42,False
+School Supplies > Teacher Supplies > Teaching Aids | TX0 FL0,CA,0.16398205187009474,1.1032547699214363,False,False,other,670471.95,False
+School Supplies > Teacher Supplies > Teaching Aids | TX0 FL0,TX,0.3278671003924695,1.1032547699214363,False,False,other,670471.95,False

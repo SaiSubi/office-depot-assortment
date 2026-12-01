@@ -15,7 +15,7 @@ from matplotlib.ticker import FuncFormatter, MultipleLocator, PercentFormatter
 from viz_style import (plt, SERIES, STATE_COLOR, SEQ, DIV_LO, DIV_MID, DIV_HI, OTHER, INK, INK2, MUTED, GRID,
                        subtitle, source, fig_title)
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "analysis" / "data"
 FULL = DATA / "full_clean"
 FIG = ROOT / "analysis" / "output" / "eda"

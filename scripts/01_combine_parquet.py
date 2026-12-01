@@ -1,13 +1,13 @@
 """Step 1: combine the parquet part files for products and stores into single CSVs.
 
-Input : raw data/<table>/<table>/part-*.parquet
+Input : raw data/<table>/**/part-*.parquet  (flat or nested course layout)
 Output: analysis/data/products_raw.csv, analysis/data/stores_raw.csv
 sales_weekly (30M rows) stays in parquet; later scripts read it directly.
 """
 from pathlib import Path
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw data"
 OUT = ROOT / "analysis" / "data"                # core analysis tables
 MID = OUT / "intermediate"                      # intermediate build files
@@ -18,7 +18,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 
 def combine(table: str) -> pd.DataFrame:
-    parts = sorted((RAW / table / table).glob("part-*.parquet"))
+    parts = sorted((RAW / table).rglob("part-*.parquet"))
     df = pd.concat([pd.read_parquet(p) for p in parts], ignore_index=True)
     print(f"{table}: {len(parts)} parts -> {df.shape[0]:,} rows x {df.shape[1]} cols")
     return df

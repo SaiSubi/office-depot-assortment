@@ -1,0 +1,132 @@
+events entering estimation: 22 [6745, 6750, 129, 511, 895, 2220, 663, 948, 2280, 6567, 2162, 6268, 17, 211, 6178, 945, 2706, 6659, 2518, 2332, 2148, 61]
+  skipped 6745
+  skipped 6750
+  skipped 129
+MAIN (n_pre>=6)                               0-5                R=+0.058 (se 0.045) 95%CI [-0.001,+0.169] events w/ nb=5
+MAIN (n_pre>=6)                               5-10               R=+0.084 (se 0.091) 95%CI [-0.081,+0.276] events w/ nb=11
+MAIN (n_pre>=6)                               10-20              R=+0.257 (se 0.253) 95%CI [-0.059,+0.853] events w/ nb=14
+MAIN (n_pre>=6)                               20-40              R=+0.280 (se 0.202) 95%CI [-0.046,+0.728] events w/ nb=19
+MAIN (n_pre>=6)                               0-5+5-10           R=+0.142 (se 0.116) 95%CI [-0.061,+0.391] events w/ nb=11
+MAIN (n_pre>=6)                               0-5+5-10+10-20     R=+0.400 (se 0.349) 95%CI [-0.110,+1.225] events w/ nb=16
+MAIN (n_pre>=6)                               0-5+5-10+10-20+20-40 R=+0.680 (se 0.541) 95%CI [-0.121,+1.924] events w/ nb=19
+incl. Garland (5 pre wks)                     0-5+5-10+10-20     R=+0.400 (se 0.346) 95%CI [-0.108,+1.212] events w/ nb=16
+MAIN excl. 663 (Houston metro dip)            0-5+5-10           R=+0.077 (se 0.102) 95%CI [-0.094,+0.309] events w/ nb=10
+MAIN excl. 663 (Houston metro dip)            0-5+5-10+10-20     R=+0.091 (se 0.147) 95%CI [-0.174,+0.404] events w/ nb=15
+MAIN excl. 663 (Houston metro dip)            20-40              R=+0.133 (se 0.141) 95%CI [-0.120,+0.432] events w/ nb=18
+median per-event R0-10 (events w/ nb): 0.2625912815838381  R0-20: 0.10147300940912429
+
+per-neighbour % revenue lift by band (mean over neighbour-events):
+  0-5    n_pairs= 10 events= 5 lift=+0.086 (event-boot se 0.099)  share-of-closed per neighbour=+0.147
+  5-10   n_pairs= 26 events=11 lift=+0.056 (event-boot se 0.053)  share-of-closed per neighbour=+0.092
+  10-20  n_pairs= 56 events=14 lift=+0.076 (event-boot se 0.027)  share-of-closed per neighbour=+0.131
+  20-40  n_pairs=135 events=19 lift=+0.038 (event-boot se 0.020)  share-of-closed per neighbour=+0.060
+
+LOO 0-20mi: {'count': 19.0, 'mean': 0.4, 'std': 0.083, 'min': 0.091, '25%': 0.401, '50%': 0.419, '75%': 0.427, 'max': 0.486}
+LOO 0-10mi: {'count': 19.0, 'mean': 0.142, 'std': 0.029, 'min': 0.068, '25%': 0.136, '50%': 0.149, '75%': 0.152, 'max': 0.191}
+per-event R_0-20:
+  event state close_week  n_0-5  n_5-10  n_10-20  n_20-40   R020  R_20-40     cf_wk
+   511    FL 2025-06-16      0       4        5        3 -0.265    0.005 50214.578
+   895    CA 2025-06-23      0       1        4       14 -0.418   -0.695 61052.437
+  2220    TX 2025-06-23      0       0        1       11 -0.139   -0.362 38703.706
+   663    TX 2025-06-30      0       3       13       14  8.713    4.233 27569.228
+   948    CA 2025-07-28      0       0        1        7  0.019    0.723 32072.082
+  2280    FL 2025-07-28      1       2        3        9  2.801    1.839 29814.241
+  6567    CA 2025-07-28      0       0        0        1  0.000   -0.218 52492.946
+  2162    FL 2025-10-27      0       0        0        5  0.000   -0.541 46718.900
+  6268    FL 2025-11-17      4       4        4        7  0.012    0.313 47955.315
+    17    TX 2025-11-17      0       0        2       11  0.137    1.057 37720.095
+   211    FL 2025-12-22      0       1        0        3  0.368    0.223 43756.276
+  6178    CA 2026-01-26      0       0        2        7  0.385    1.136 36384.589
+   945    CA 2026-02-23      0       3        0        1  0.066   -0.104 57616.284
+  2706    FL 2026-02-23      1       1        1        1  0.634    0.150 30201.114
+  6659    FL 2026-02-23      0       0        4        4 -0.023   -0.117 37634.803
+  2518    TX 2026-04-27      0       1        6       12  0.380    0.765 33092.661
+  2332    CA 2026-04-27      1       1        2       10  0.205   -0.167 40261.227
+  2148    FL 2026-06-22      0       0        0        3  0.000   -0.154 35699.832
+    61    TX 2026-06-22      3       5        8       12 -1.662    0.022 30820.805
+
+event-time path, recapture share (binned):
+ near         0-10  10-20  20-40
+(-41, -33] -0.145 -0.047 -0.100
+(-33, -27] -0.112  0.081  0.072
+(-27, -20] -0.038  0.110  0.075
+(-20, -13]  0.050 -0.088 -0.043
+(-13, -9]  -0.070  0.218  0.057
+(-9, -5]    0.002 -0.024  0.001
+(-5, -1]    0.291  0.383  0.231
+(-1, 3]     0.254  0.264  0.290
+(3, 7]      0.093  0.391  0.330
+(7, 12]    -0.088  0.030  0.034
+(12, 18]    0.107  0.050  0.147
+(18, 25]    0.184  0.207  0.403
+PLACEBO within-pre (fake close at -26)        0-5+5-10           R=+0.162 (se 0.124) 95%CI [-0.046,+0.433] events w/ nb=7
+PLACEBO within-pre (fake close at -26)        0-5+5-10+10-20     R=+0.192 (se 0.156) 95%CI [-0.078,+0.528] events w/ nb=9
+twin controls (5 best pre-shape)              0-5+5-10+10-20     R=+0.083 (se 0.122) 95%CI [-0.157,+0.327] events w/ nb=16
+twin controls (5 best pre-shape)              0-5+5-10           R=+0.070 (se 0.098) 95%CI [-0.116,+0.273] events w/ nb=11
+twin controls (5 best pre-shape) excl.663     0-5+5-10+10-20     R=+0.062 (se 0.121) 95%CI [-0.170,+0.310] events w/ nb=15
+twin controls (5 best pre-shape) excl.663     0-5+5-10           R=+0.066 (se 0.096) 95%CI [-0.122,+0.254] events w/ nb=10
+  skipped 511
+  skipped 895
+  skipped 2220
+pre -30..-17 (longer wind-down excl.)         0-5+5-10+10-20     R=+0.312 (se 0.182) 95%CI [-0.009,+0.705] events w/ nb=13
+pre -30..-17 (longer wind-down excl.)         0-5+5-10           R=+0.186 (se 0.129) 95%CI [-0.032,+0.472] events w/ nb=9
+pre -30..-17 (longer wind-down excl.) excl.663 0-5+5-10+10-20     R=+0.247 (se 0.180) 95%CI [-0.063,+0.636] events w/ nb=12
+pre -30..-17 (longer wind-down excl.) excl.663 0-5+5-10           R=+0.177 (se 0.133) 95%CI [-0.047,+0.468] events w/ nb=8
+post 0..12 (short run)                        0-5+5-10+10-20     R=+0.336 (se 0.334) 95%CI [-0.133,+1.131] events w/ nb=16
+post 0..12 (short run)                        0-5+5-10           R=+0.095 (se 0.125) 95%CI [-0.116,+0.379] events w/ nb=11
+post 0..12 (short run) excl.663               0-5+5-10+10-20     R=+0.038 (se 0.124) 95%CI [-0.175,+0.303] events w/ nb=15
+post 0..12 (short run) excl.663               0-5+5-10           R=+0.030 (se 0.103) 95%CI [-0.154,+0.250] events w/ nb=10
+post 13..25 (longer run)                      0-5+5-10+10-20     R=+0.189 (se 0.104) 95%CI [-0.006,+0.403] events w/ nb=14
+post 13..25 (longer run)                      0-5+5-10           R=+0.098 (se 0.052) 95%CI [+0.002,+0.205] events w/ nb=8
+post 13..25 (longer run) excl.663             0-5+5-10+10-20     R=+0.160 (se 0.101) 95%CI [-0.033,+0.358] events w/ nb=13
+post 13..25 (longer run) excl.663             0-5+5-10           R=+0.101 (se 0.055) 95%CI [-0.001,+0.208] events w/ nb=8
+no overlap adjustment                         0-5+5-10+10-20     R=+0.636 (se 0.346) 95%CI [+0.075,+1.397] events w/ nb=17
+no overlap adjustment                         0-5+5-10           R=+0.251 (se 0.132) 95%CI [+0.008,+0.531] events w/ nb=14
+no overlap adjustment excl.663                0-5+5-10+10-20     R=+0.375 (se 0.222) 95%CI [-0.024,+0.828] events w/ nb=16
+no overlap adjustment excl.663                0-5+5-10           R=+0.189 (se 0.124) 95%CI [-0.030,+0.447] events w/ nb=13
+controls >60 mi                               0-5+5-10+10-20     R=+0.384 (se 0.349) 95%CI [-0.115,+1.238] events w/ nb=16
+controls >60 mi                               0-5+5-10           R=+0.140 (se 0.120) 95%CI [-0.065,+0.416] events w/ nb=11
+controls >60 mi excl.663                      0-5+5-10+10-20     R=+0.080 (se 0.145) 95%CI [-0.180,+0.390] events w/ nb=15
+controls >60 mi excl.663                      0-5+5-10           R=+0.075 (se 0.101) 95%CI [-0.102,+0.290] events w/ nb=10
+  skipped 663
+  skipped 6567
+  skipped 6268
+  skipped 945
+  skipped 2706
+  skipped 2518
+  skipped 61
+ring controls 30-80 mi                        0-5+5-10+10-20     R=+0.197 (se 0.126) 95%CI [+0.008,+0.495] events w/ nb=10
+ring controls 30-80 mi                        0-5+5-10           R=+0.142 (se 0.110) 95%CI [-0.012,+0.401] events w/ nb=5
+ring controls 30-80 mi excl.663               0-5+5-10+10-20     R=+0.197 (se 0.124) 95%CI [+0.009,+0.464] events w/ nb=10
+ring controls 30-80 mi excl.663               0-5+5-10           R=+0.142 (se 0.109) 95%CI [-0.018,+0.380] events w/ nb=5
+  skipped 511
+  skipped 663
+  skipped 6567
+  skipped 17
+  skipped 945
+  skipped 2706
+  skipped 2518
+  skipped 2148
+  skipped 61
+metro ring controls 25-50 mi                  0-5+5-10+10-20     R=+0.178 (se 0.166) 95%CI [-0.084,+0.556] events w/ nb=9
+metro ring controls 25-50 mi                  0-5+5-10           R=+0.102 (se 0.147) 95%CI [-0.149,+0.435] events w/ nb=5
+metro ring controls 25-50 mi excl.663         0-5+5-10+10-20     R=+0.178 (se 0.161) 95%CI [-0.085,+0.547] events w/ nb=9
+metro ring controls 25-50 mi excl.663         0-5+5-10           R=+0.102 (se 0.146) 95%CI [-0.146,+0.429] events w/ nb=5
+
+randomization placebo ...
+fake closures: n=300 single-event R0-20 mean -0.042 sd 0.483; R0-10 mean -0.016 sd 0.244
+pooled 19-event placebo R0-20: mean -0.041, 95% band [-0.254,+0.147]; p(placebo >= actual 0.400) = 0.000
+pooled R0-10: placebo 95% band [-0.133,+0.072]; p = 0.000
+
+stacked TWFE log revenue (clustered by event):
+           coef      se
+t_0_5    0.0781  0.0662
+t_5_10   0.0574  0.0512
+t_10_20  0.0442  0.0331
+t_20_40  0.0233  0.0214
+excl. 663:
+           coef      se
+t_0_5    0.0743  0.0666
+t_5_10   0.0343  0.0506
+t_10_20  0.0096  0.0186
+t_20_40  0.0136  0.0214

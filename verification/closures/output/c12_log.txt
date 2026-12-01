@@ -1,0 +1,67 @@
+
+=== comparison: metro week effects | closures used 30 ===
+                         R  placebo_sd     lo     hi  p_two_sided  placebo_mean  R_adj  adj_lo  adj_hi comparison
+liquidation -10..-1  0.234       0.080  0.078  0.391        0.035         0.071  0.164   0.007   0.320      metro
+hangover 0..12       0.369       0.083  0.207  0.531        0.000         0.063  0.306   0.145   0.468      metro
+steady 13..26        0.481       0.091  0.302  0.659        0.000         0.098  0.382   0.204   0.561      metro
+long run 27+         0.527       0.091  0.349  0.706        0.000         0.149  0.379   0.200   0.557      metro
+--- pre-trend spec (reference = weeks <= -21) ---
+                         R  placebo_sd     lo     hi  p_two_sided  placebo_mean  R_adj  adj_lo  adj_hi              comparison
+pre -20..-11         0.059       0.087 -0.112  0.230         0.98         0.054  0.004  -0.167   0.175  metro (pre-trend spec)
+liquidation -10..-1  0.190       0.096  0.002  0.379         0.19         0.067  0.123  -0.065   0.311  metro (pre-trend spec)
+hangover 0..12       0.332       0.094  0.147  0.516         0.00         0.059  0.273   0.088   0.457  metro (pre-trend spec)
+steady 13..26        0.413       0.095  0.226  0.600         0.00         0.074  0.339   0.152   0.526  metro (pre-trend spec)
+long run 27+         0.449       0.102  0.249  0.648         0.00         0.115  0.334   0.134   0.533  metro (pre-trend spec)
+
+=== comparison: state week effects | closures used 30 ===
+                         R  placebo_sd     lo     hi  p_two_sided  placebo_mean  R_adj  adj_lo  adj_hi comparison
+liquidation -10..-1  0.307       0.068  0.174  0.439        0.005         0.105  0.201   0.069   0.334      state
+hangover 0..12       0.398       0.067  0.267  0.530        0.000         0.091  0.308   0.176   0.439      state
+steady 13..26        0.430       0.077  0.280  0.581        0.000         0.098  0.332   0.182   0.483      state
+long run 27+         0.613       0.080  0.457  0.769        0.000         0.185  0.428   0.272   0.584      state
+--- pre-trend spec (reference = weeks <= -21) ---
+                         R  placebo_sd     lo     hi  p_two_sided  placebo_mean  R_adj  adj_lo  adj_hi              comparison
+pre -20..-11         0.085       0.082 -0.077  0.246         0.79         0.066  0.018  -0.143   0.180  state (pre-trend spec)
+liquidation -10..-1  0.252       0.092  0.071  0.433         0.10         0.086  0.165  -0.016   0.346  state (pre-trend spec)
+hangover 0..12       0.329       0.091  0.151  0.507         0.00         0.054  0.275   0.097   0.453  state (pre-trend spec)
+steady 13..26        0.331       0.092  0.151  0.512         0.00         0.056  0.275   0.095   0.456  state (pre-trend spec)
+long run 27+         0.504       0.091  0.326  0.681         0.00         0.128  0.376   0.199   0.554  state (pre-trend spec)
+
+leave-one-closure-out ranges:
+        hang               steady                 long              
+         min median    max    min median    max    min median    max
+G                                                                   
+metro  0.241  0.369  0.430  0.332  0.481  0.576  0.396  0.527  0.690
+state  0.279  0.398  0.452  0.293  0.430  0.505  0.501  0.613  0.792
+
+sensitivity:
+             spec     G  liquidation -10..-1  hangover 0..12  steady 13..26  long run 27+
+              K=3 metro                0.180           0.304          0.368         0.410
+              K=3 state                0.246           0.347          0.346         0.475
+ all within 20 mi metro                0.242           0.361          0.477         0.486
+ all within 20 mi state                0.307           0.327          0.297         0.557
+            units metro                0.140           0.273          0.332         0.343
+            units state                0.150           0.253          0.298         0.333
+excl. Houston 663 metro                0.217           0.347          0.442         0.501
+excl. Houston 663 state                0.274           0.356          0.373         0.561
+excl. all Houston metro                0.228           0.364          0.510         0.492
+excl. all Houston state                0.262           0.348          0.473         0.512
+
+cumulative by rank:
+ k     G  hangover 0..12  steady 13..26  long run 27+
+ 1 metro           0.070          0.101         0.105
+ 1 state           0.032          0.068         0.087
+ 2 metro           0.112          0.118         0.145
+ 2 state           0.089          0.060         0.145
+ 3 metro           0.202          0.219         0.215
+ 3 state           0.100          0.103         0.176
+ 4 metro           0.188          0.234         0.197
+ 4 state           0.152          0.166         0.189
+ 5 metro           0.213          0.253         0.208
+ 5 state           0.148          0.127         0.177
+ 6 metro           0.230          0.250         0.185
+ 6 state           0.201          0.172         0.212
+ 7 metro           0.234          0.271         0.215
+ 7 state           0.210          0.181         0.243
+ 8 metro           0.235          0.224         0.205
+ 8 state           0.222          0.180         0.265

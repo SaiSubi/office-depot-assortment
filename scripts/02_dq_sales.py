@@ -13,7 +13,7 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw data"
 OUT = ROOT / "analysis" / "data"                # core analysis tables
 MID = OUT / "intermediate"                      # intermediate build files
@@ -24,7 +24,7 @@ for d in (MID, SUP, FULL):
 
 
 def load_sales() -> pd.DataFrame:
-    t = pq.read_table(RAW / "sales_weekly" / "sales_weekly")
+    t = pq.read_table(RAW / "sales_weekly")
     # ids are all-digit strings; int32 keeps 30M rows within memory
     for c in ["store_id", "product_id"]:
         assert pc.all(pc.match_substring_regex(t[c], r"^\d+$")).as_py(), f"non-numeric {c}"

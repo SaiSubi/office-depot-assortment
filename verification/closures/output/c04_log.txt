@@ -1,0 +1,50 @@
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+  g = np.nanmean(Cg, axis=1)                              # mean control YoY growth per week
+{'lam': 2, 'spec': 'event FE', 'beta': 0.08381866102738186, 'se': 0.07727722347676753, 'boot_lo': -0.03668207730116108, 'boot_hi': 0.24379317321852886, 'n_pairs': 227, 'n_events': 19}
+{'lam': 2, 'spec': 'event FE excl.663', 'beta': 0.07571303955795586, 'se': 0.07731024271804555, 'boot_lo': -0.05246865042944881, 'boot_hi': 0.22487233860787867, 'n_pairs': 197, 'n_events': 18}
+{'lam': 2, 'spec': 'no FE', 'beta': -0.025592261774003255, 'se': 0.09494866193248826, 'boot_lo': -0.17942581760225487, 'boot_hi': 0.1661187377220631, 'n_pairs': 227, 'n_events': 19}
+{'lam': 2, 'spec': 'no FE excl.663', 'beta': 0.03397670415732369, 'se': 0.07681989644400836, 'boot_lo': -0.08523185085600016, 'boot_hi': 0.18174370025442846, 'n_pairs': 197, 'n_events': 18}
+{'lam': 3, 'spec': 'event FE', 'beta': 0.09749759371150865, 'se': 0.08698177093088336, 'boot_lo': -0.04838763066915267, 'boot_hi': 0.2713236769985228, 'n_pairs': 227, 'n_events': 19}
+{'lam': 3, 'spec': 'event FE excl.663', 'beta': 0.08844619109380032, 'se': 0.08715480059176223, 'boot_lo': -0.06067231748177828, 'boot_hi': 0.27183636888317536, 'n_pairs': 197, 'n_events': 18}
+{'lam': 3, 'spec': 'no FE', 'beta': -0.035006666115175084, 'se': 0.11207516143897323, 'boot_lo': -0.2579257061504522, 'boot_hi': 0.16812494537017872, 'n_pairs': 227, 'n_events': 19}
+{'lam': 3, 'spec': 'no FE excl.663', 'beta': 0.03762211597399719, 'se': 0.08854999588043488, 'boot_lo': -0.11746519677085081, 'boot_hi': 0.2216167266975478, 'n_pairs': 197, 'n_events': 18}
+{'lam': 5, 'spec': 'event FE', 'beta': 0.131290240980446, 'se': 0.10415434472898452, 'boot_lo': -0.06005369339414873, 'boot_hi': 0.3128269388034367, 'n_pairs': 227, 'n_events': 19}
+{'lam': 5, 'spec': 'event FE excl.663', 'beta': 0.12037036292831413, 'se': 0.10490322060322928, 'boot_lo': -0.07152180194551322, 'boot_hi': 0.3203576322355027, 'n_pairs': 197, 'n_events': 18}
+{'lam': 5, 'spec': 'no FE', 'beta': -0.05388319038995834, 'se': 0.14720253647538614, 'boot_lo': -0.3449798435828083, 'boot_hi': 0.19593550956871142, 'n_pairs': 227, 'n_events': 19}
+{'lam': 5, 'spec': 'no FE excl.663', 'beta': 0.04500158721239794, 'se': 0.11206313382864248, 'boot_lo': -0.13789585640251223, 'boot_hi': 0.24378942414760027, 'n_pairs': 197, 'n_events': 18}
+{'lam': 8, 'spec': 'event FE', 'beta': 0.20116457747765018, 'se': 0.12998147778842414, 'boot_lo': -0.1044784730009214, 'boot_hi': 0.40060946941384873, 'n_pairs': 227, 'n_events': 19}
+{'lam': 8, 'spec': 'event FE excl.663', 'beta': 0.18612977838586528, 'se': 0.1319520548507453, 'boot_lo': -0.08515969761167293, 'boot_hi': 0.3925556187857549, 'n_pairs': 197, 'n_events': 18}
+{'lam': 8, 'spec': 'no FE', 'beta': -0.08816109909512126, 'se': 0.2004632736223896, 'boot_lo': -0.48159985126047, 'boot_hi': 0.24423043767600683, 'n_pairs': 227, 'n_events': 19}
+{'lam': 8, 'spec': 'no FE excl.663', 'beta': 0.05229310071135407, 'se': 0.14970883765179335, 'boot_lo': -0.20461373956164533, 'boot_hi': 0.32388618201345903, 'n_pairs': 197, 'n_events': 18}
+{'lam': 12, 'spec': 'event FE', 'beta': 0.30758354481068634, 'se': 0.1666543775757585, 'boot_lo': -0.09027175737776073, 'boot_hi': 0.5548102012524478, 'n_pairs': 227, 'n_events': 19}
+{'lam': 12, 'spec': 'event FE excl.663', 'beta': 0.28549931860635147, 'se': 0.17029173321397892, 'boot_lo': -0.11823769636198467, 'boot_hi': 0.5284220962686652, 'n_pairs': 197, 'n_events': 18}
+{'lam': 12, 'spec': 'no FE', 'beta': -0.1416881078913545, 'se': 0.25319146228144473, 'boot_lo': -0.6233880848266794, 'boot_hi': 0.3064766728893247, 'n_pairs': 227, 'n_events': 19}
+{'lam': 12, 'spec': 'no FE excl.663', 'beta': 0.04706622676628235, 'se': 0.19052635287016587, 'boot_lo': -0.2712326490538077, 'boot_hi': 0.4052536355088094, 'n_pairs': 197, 'n_events': 18}
+           0-5    10-20    20-40     5-10    cf_wk  n_weeks
+event                                                      
+17         0.0   9582.0  16188.0      0.0  35796.0       26
+61         0.0   6089.0   4378.0   6821.0  23558.0       16
+211        0.0      0.0  23003.0  22333.0  32874.0       20
+663        0.0      0.0  -1953.0      0.0  35648.0       11
+945        0.0      0.0  -5064.0  -9351.0  66960.0       26
+2148       0.0      0.0 -15341.0      0.0  39538.0       16
+2162       0.0      0.0 -36765.0      0.0  47820.0       12
+2332   -1751.0  -4702.0 -10343.0   -610.0  45748.0       24
+2518       0.0  -2424.0  -1669.0   5379.0  38598.0       24
+2706   14545.0   -837.0   2508.0   2542.0  33571.0       26
+6178       0.0  17438.0  50199.0      0.0  36353.0       25
+6268   11776.0  23733.0  36318.0  44084.0  46609.0       15
+6659       0.0      0.0 -10613.0      0.0  41558.0       26
+YoY-matched 0-5+5-10: R=+0.333 95%CI [+0.017,+0.762] events=7
+YoY-matched 0-5+5-10+10-20: R=+0.402 95%CI [+0.070,+0.855] events=9
+YoY-matched 20-40: R=+0.097 95%CI [-0.180,+0.411] events=13
+YoY per-neighbour lift by band: {'mean': {'0-5': 0.078, '10-20': 0.064, '20-40': 0.017, '5-10': 0.115}, 'count': {'0-5': 6, '10-20': 14, '20-40': 43, '5-10': 13}}

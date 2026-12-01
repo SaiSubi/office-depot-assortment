@@ -81,14 +81,15 @@ In plain terms: **log(store's sales this week) = its usual level + its metro's s
 
 | Script | Output | Notes |
 |---|---|---|
-| `01_store_week_panel.py` | `01_store_week.parquet`, `01_store_week_grp.parquet` | From the raw `data 2/` parquet (about 1 min) |
+| `01_store_week_panel.py` | `01_store_week.parquet`, `01_store_week_grp.parquet` | From the raw `raw data/` parquet (about 1 min; git-ignored, rebuilt by this script) |
 | `02_locator_check.py` | `02_locator_check.csv` | Web fetch; cached result from 2026-11-24 |
 | `03_closure_events.py` | `03_closure_events.csv`, `03_closed_rr_paths.csv` | Closure week, liquidation onset, neighbors |
 | `04_closure_vs_tracking_gap.py` | `04_signals.csv`, `04_summary.txt`, `04_closure_vs_gap_paths.png` | Real closure vs feed gap |
 | `05_wayback_dates.py` | `05_wayback.csv` | Internet Archive dates; cached result from 2026-11-26 |
 | `06_recapture.py` | `06_main.csv`, `06_pretrend.csv`, `06_loo.csv`, `06_sensitivity.csv`, `06_rank.csv/png`, `06_curve.csv/png`, `06_headline.txt` | **Main result** (about 25 min with all checks) |
 | `07_liquidation.py` | `07_liquidation.csv/txt` | Closing-sale timing and stock-up, in units |
+| `08_example_closure.py` | `08_example_945.csv` | Worked example for the deck: the same comparison done by hand for one closure (`python 08_example_closure.py 945` → Fresno, 28% steady state). Illustration only; `06` is the result |
 
-**Run order:** `01 → 03 → 04 → 06 → 07`. `02` and `05` use the cached files. Inputs come from `../analysis/data/full_clean/stores_clean.csv` (Yang's cleaned store table) and `../data 2/` (raw sales); both are git-ignored, so get them from the team Drive.
+**Run order:** `01 → 03 → 04 → 06 → 07 → 08`. `02` and `05` query the web; their cached results are committed, so skip them. Inputs: `../analysis/data/full_clean/stores_clean.csv` (built by `../scripts/03_dq_stores.py`) and `../raw data/` (raw sales); both are git-ignored (see the main README for setup).
 
-`../verification/` holds the exploratory work behind these choices: earlier recapture designs (c03, c11, c12), the drift investigation (c13, c14), tax holidays, and the product-level checks.
+[`../verification/`](../verification/README.md) holds the exploratory work behind these choices: earlier recapture designs (c03, c11, c12), the drift investigation (c13, c14), tax holidays, and the product-level checks.

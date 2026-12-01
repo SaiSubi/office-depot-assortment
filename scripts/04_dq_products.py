@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw data"
 OUT = ROOT / "analysis" / "data"                # core analysis tables
 MID = OUT / "intermediate"                      # intermediate build files
@@ -73,7 +73,7 @@ if __name__ == "__main__":
     # ---------- missing / basic ----------
     add("rows / unique product_id", f"{len(p):,} / {p.product_id.nunique():,}")
     add("null values", int(p.isna().sum().sum()))
-    add("blank strings", int((p.select_dtypes("str").apply(lambda c: c.str.strip() == "")).sum().sum()))
+    add("blank strings", int((p[[c for c in p.columns if pd.api.types.is_string_dtype(p[c])]].apply(lambda c: c.str.strip() == "")).sum().sum()))
     add("unique raw titles", f"{p.title.nunique():,}")
 
     # ---------- titles ----------
@@ -143,7 +143,7 @@ if __name__ == "__main__":
 
     # ---------- entry / exit: naive vs comp-store based ----------
     comp_b = set(stores.loc[stores.comp_B_core_88wk, "store_id"])
-    t = pq.read_table(RAW / "sales_weekly" / "sales_weekly", columns=["week_start", "store_id", "product_id", "units"])
+    t = pq.read_table(RAW / "sales_weekly", columns=["week_start", "store_id", "product_id", "units"])
     s = t.to_pandas()
     s["store_id"] = s.store_id.astype("int32")
     s["product_id"] = s.product_id.astype("int32")

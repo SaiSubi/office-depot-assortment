@@ -1,6 +1,14 @@
+# Data: not redistributed (course data; get it from the course / team Drive)
+raw data/
 data 2/
 data/
+analysis/
 *.parquet
+
+# Large, regenerable outputs
+verification/output/replacement_pairs_yang_rule.csv
+
+# Course PDFs and local files
 *.pdf
 .DS_Store
 __pycache__/

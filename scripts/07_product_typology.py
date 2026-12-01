@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "analysis" / "data"
 EDA = OUT / "eda"                       # EDA working tables (07, 09)
 EDA.mkdir(exist_ok=True)

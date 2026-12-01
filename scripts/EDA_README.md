@@ -7,13 +7,12 @@ All analysis uses **comp stores**: 227 stores in the data feed for all 88 weeks 
 ## Repository layout
 
 ```
-analysis/
-  scripts/                 core Python pipeline (01-05, 07-10) + shared chart style
-  data/
-    full_clean/            cleaned full-data tables (all stores, all weeks)
-    *_comp.*               comp-store tables: use these for analysis
-    data_dictionary_comp.xlsx
-    eda/                   EDA working tables (product types, store clusters)
+scripts/                   core Python pipeline (01-05, 07-10) + shared chart style (this folder)
+analysis/data/             written by the scripts (git-ignored)
+  full_clean/              cleaned full-data tables (all stores, all weeks)
+  *_comp.*                 comp-store tables: use these for analysis
+  data_dictionary_comp.xlsx
+  eda/                     EDA working tables (product types, store clusters)
 deliverables/              EDA deck (.pptx) and report (.docx)
 ```
 
@@ -25,26 +24,28 @@ The raw data is not stored here. Get it from the course drive and place it at th
 
 ```
 raw data/
-  products/products/part-*.parquet
-  stores/stores/part-*.parquet
-  sales_weekly/sales_weekly/part-*.parquet    (30 files, 30.1M rows)
+  products/part-*.parquet
+  stores/part-*.parquet
+  sales_weekly/part-*.parquet    (30 files, 30.1M rows)
 ```
 
-`analysis/data/sales_weekly_comp.parquet` (141 MB) is above GitHub's 100 MB file limit. It is either tracked with Git LFS or rebuilt locally by running scripts 01-05.
+The nested course-download layout (`products/products/part-*.parquet`) also works.
+
+`analysis/data/` is not in the repository (`sales_weekly_comp.parquet` alone is 141 MB); scripts 01-05 rebuild it from `raw data/`.
 
 ## Setup
 
 Python 3.12 with:
 
 ```
-pip install pandas numpy pyarrow matplotlib scikit-learn openpyxl
+pip install -r requirements.txt   # from the project root
 ```
 
 Tested with pandas 3.1, numpy 2.5, pyarrow 26.0, matplotlib 3.11, scikit-learn 1.9, openpyxl 3.1.
 
 ## Scripts
 
-Run from `analysis/scripts/`, in this order. Each script's docstring lists its inputs and outputs.
+Run from the project root (e.g. `python scripts/01_combine_parquet.py`), in this order. Each script's docstring lists its inputs and outputs.
 
 | Script | What it does | Main output (in `analysis/data/`) |
 |---|---|---|

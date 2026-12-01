@@ -1,0 +1,6 @@
+closed stores' pre-period revenue vs same-state comp mean (rr): median 0.74, IQR 0.67-0.91 (comp mean = 1 by construction)
+closing stores' own trend (rr, wk -26..-13 / wk -40..-27): median 0.959 over 18 stores
+distance to nearest open store: closed median 6.5 mi vs comp stores median 6.0 mi
+closure month distribution: {'Jun': 6, 'Feb': 4, 'Jul': 3, 'Sep': 3, 'Nov': 2, 'Apr': 2, 'Mar': 1, 'May': 1, 'Oct': 1, 'Dec': 1, 'Jan': 1}
+receivers within 20 mi: median pre-rev $63,532/wk vs closed median $44,437/wk
+events with an overlapping closure within 20 mi & 30 wks: 13 of 25

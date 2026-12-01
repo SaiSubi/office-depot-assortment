@@ -12,7 +12,7 @@ import glob
 import pandas as pd
 import pyarrow.parquet as pq
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw data"
 OUT = ROOT / "analysis" / "data"                # core analysis tables
 SUP = OUT / "dq_support"                        # DQ evidence and lookup tables

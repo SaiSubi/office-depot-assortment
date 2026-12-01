@@ -4,7 +4,7 @@ Output: output/01_store_week_grp.parquet, output/01_store_week.parquet
 """
 from pathlib import Path
 import numpy as np, pandas as pd
-ROOT = Path(__file__).resolve().parents[1]; RAW = ROOT / "data 2"; OUT = Path(__file__).resolve().parent / "output"
+ROOT = Path(__file__).resolve().parents[1]; RAW = ROOT / "raw data"; OUT = Path(__file__).resolve().parent / "output"
 p = pd.read_parquet(RAW / "products", columns=["product_id", "category_path"])
 L = p.category_path.str.split(" > ")
 l1, l2 = L.str[0], L.str[1].fillna("")

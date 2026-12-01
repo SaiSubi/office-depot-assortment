@@ -11,7 +11,7 @@ import json
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "analysis" / "data"
 OUTD = ROOT / "analysis" / "output" / "clusters"
 HALF, W1 = pd.Timestamp("2025-12-29"), pd.Timestamp("2026-10-05")

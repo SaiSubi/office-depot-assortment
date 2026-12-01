@@ -1,0 +1,57 @@
+{'store_id': 895, 'group': 'stopped_reporting', 'data_stop': '2025-06-23', 'n_snaps': 2, 'last_live': '20241109', 'first_gone': '20251216', 'titles': '20251216:gone 20241109:live'}
+{'store_id': 103, 'group': 'stopped_reporting', 'data_stop': '2025-04-21', 'n_snaps': 4, 'last_live': '20250807', 'first_gone': None, 'titles': '20250807:live'}
+{'store_id': 861, 'group': 'stopped_reporting', 'data_stop': '2025-04-21', 'n_snaps': 3, 'last_live': '20241012', 'first_gone': '20251116', 'titles': '20251116:gone 20241012:live'}
+{'store_id': 67, 'group': 'stopped_reporting', 'data_stop': '2024-12-16', 'n_snaps': 2, 'last_live': '20241013', 'first_gone': '20251012', 'titles': '20251012:gone 20241013:live'}
+{'store_id': 511, 'group': 'stopped_reporting', 'data_stop': '2025-06-16', 'n_snaps': 2, 'last_live': None, 'first_gone': '20251209', 'titles': '20251209:gone 20241007:other'}
+{'store_id': 6268, 'group': 'stopped_reporting', 'data_stop': '2025-11-17', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 12, 'group': 'stopped_reporting', 'data_stop': '2024-10-21', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 628, 'group': 'stopped_reporting', 'data_stop': '2024-11-18', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6760, 'group': 'stopped_reporting', 'data_stop': '2025-03-24', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 2518, 'group': 'stopped_reporting', 'data_stop': '2026-04-27', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 406, 'group': 'stopped_reporting', 'data_stop': '2026-09-14', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 211, 'group': 'stopped_reporting', 'data_stop': '2025-12-22', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6249, 'group': 'stopped_reporting', 'data_stop': '2026-09-07', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6567, 'group': 'stopped_reporting', 'data_stop': '2025-07-28', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6745, 'group': 'stopped_reporting', 'data_stop': '2025-02-24', 'n_snaps': 1, 'last_live': None, 'first_gone': None, 'titles': '20240224:other'}
+{'store_id': 948, 'group': 'stopped_reporting', 'data_stop': '2025-07-28', 'n_snaps': 3, 'last_live': '20250715', 'first_gone': '20260309', 'titles': '20260309:gone 20250715:live'}
+{'store_id': 2148, 'group': 'stopped_reporting', 'data_stop': '2026-06-22', 'n_snaps': 3, 'last_live': '20251016', 'first_gone': None, 'titles': '20251016:live'}
+{'store_id': 663, 'group': 'stopped_reporting', 'data_stop': '2025-06-30', 'n_snaps': 4, 'last_live': '20241102', 'first_gone': '20251118', 'titles': '20251118:gone 20241102:live'}
+{'store_id': 2706, 'group': 'stopped_reporting', 'data_stop': '2026-02-23', 'n_snaps': 2, 'last_live': '20250715', 'first_gone': None, 'titles': '20250715:live'}
+{'store_id': 945, 'group': 'stopped_reporting', 'data_stop': '2026-02-23', 'n_snaps': 4, 'last_live': None, 'first_gone': '20260811', 'titles': '20260811:gone 20260122:other 20250910:other 20241011:other'}
+{'store_id': 17, 'group': 'stopped_reporting', 'data_stop': '2025-11-17', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6208, 'group': 'stopped_reporting', 'data_stop': '2024-11-18', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 129, 'group': 'stopped_reporting', 'data_stop': '2025-05-26', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 2210, 'group': 'stopped_reporting', 'data_stop': '2025-12-01', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 61, 'group': 'stopped_reporting', 'data_stop': '2026-06-22', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 2256, 'group': 'stopped_reporting', 'data_stop': '2025-12-01', 'n_snaps': 4, 'last_live': '20260612', 'first_gone': None, 'titles': '20260612:live'}
+{'store_id': 6750, 'group': 'stopped_reporting', 'data_stop': '2025-03-24', 'n_snaps': 2, 'last_live': '20241205', 'first_gone': None, 'titles': '20241205:live'}
+{'store_id': 6478, 'group': 'stopped_reporting', 'data_stop': '2025-03-24', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 2162, 'group': 'stopped_reporting', 'data_stop': '2025-10-27', 'n_snaps': 3, 'last_live': '20241014', 'first_gone': '20251106', 'titles': '20251106:gone 20241014:live'}
+{'store_id': 554, 'group': 'stopped_reporting', 'data_stop': '2026-09-14', 'n_snaps': 2, 'last_live': '20251015', 'first_gone': None, 'titles': '20251015:live'}
+{'store_id': 6659, 'group': 'stopped_reporting', 'data_stop': '2026-02-23', 'n_snaps': 3, 'last_live': '20260211', 'first_gone': None, 'titles': '20260211:live'}
+{'store_id': 2280, 'group': 'stopped_reporting', 'data_stop': '2025-07-28', 'n_snaps': 2, 'last_live': '20241013', 'first_gone': '20250910', 'titles': '20250910:gone 20241013:live'}
+{'store_id': 2332, 'group': 'stopped_reporting', 'data_stop': '2026-04-27', 'n_snaps': 4, 'last_live': '20251206', 'first_gone': None, 'titles': '20251206:live'}
+{'store_id': 2220, 'group': 'stopped_reporting', 'data_stop': '2025-06-23', 'n_snaps': 3, 'last_live': None, 'first_gone': None, 'titles': '20251210:other 20241013:other 20240501:other'}
+{'store_id': 6178, 'group': 'stopped_reporting', 'data_stop': '2026-01-26', 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6186, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 102, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 3293, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 108, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 5, 'last_live': '20251205', 'first_gone': None, 'titles': '20251205:live'}
+{'store_id': 2796, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 5, 'last_live': '20251013', 'first_gone': None, 'titles': '20251013:live'}
+{'store_id': 6684, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 2386, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 4, 'last_live': '20251216', 'first_gone': None, 'titles': '20251216:live'}
+{'store_id': 2362, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 2, 'last_live': '20250907', 'first_gone': None, 'titles': '20250907:live'}
+{'store_id': 597, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 2, 'last_live': '20260317', 'first_gone': None, 'titles': '20260317:live'}
+{'store_id': 155, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 3, 'last_live': '20250909', 'first_gone': None, 'titles': '20250909:live'}
+{'store_id': 416, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 3, 'last_live': '20251212', 'first_gone': None, 'titles': '20251212:live'}
+{'store_id': 477, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 6, 'last_live': '20251107', 'first_gone': None, 'titles': '20251107:live'}
+{'store_id': 3266, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 2, 'last_live': '20260710', 'first_gone': None, 'titles': '20260710:live'}
+{'store_id': 88, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 4, 'last_live': None, 'first_gone': None, 'titles': '20260810:other 20250917:other 20241107:other 20241006:other'}
+{'store_id': 6167, 'group': 'comp_control', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 917, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 922, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 3, 'last_live': '20251207', 'first_gone': None, 'titles': '20251207:live'}
+{'store_id': 943, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 3, 'last_live': '20241106', 'first_gone': None, 'titles': '20250809:other 20241106:live'}
+{'store_id': 952, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 5, 'last_live': '20260714', 'first_gone': None, 'titles': '20260714:live'}
+{'store_id': 2175, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 4, 'last_live': '20251009', 'first_gone': None, 'titles': '20260807:other 20260225:other 20251009:live'}
+{'store_id': 6235, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}
+{'store_id': 6336, 'group': 'tracking_gap_returned', 'data_stop': None, 'n_snaps': 0, 'last_live': None, 'first_gone': None, 'titles': ''}

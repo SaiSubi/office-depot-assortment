@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "analysis" / "data"                # core analysis tables
 MID = OUT / "intermediate"                      # intermediate build files
 SUP = OUT / "dq_support"                        # DQ evidence and lookup tables

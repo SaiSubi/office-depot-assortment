@@ -22,7 +22,7 @@ from sklearn.metrics import adjusted_rand_score, silhouette_score
 from viz_style import plt, SERIES, STATE_COLOR, INK, INK2, MUTED, GRID, OTHER, fig_title, source
 from matplotlib.ticker import PercentFormatter
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "analysis" / "data"
 OUTD = ROOT / "analysis" / "output" / "clusters"
 OUTD.mkdir(parents=True, exist_ok=True)
